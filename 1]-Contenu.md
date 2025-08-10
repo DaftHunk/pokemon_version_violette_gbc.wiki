@@ -110,6 +110,7 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 
 # Contenu après ligue des quatres
 La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
+
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/a380eac0-ec0e-47c4-83c1-98c39b1ce0c5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 231956" src="https://github.com/user-attachments/assets/3b423ccb-5621-471d-ae81-c0d37223039a" />
 
@@ -197,32 +198,43 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ## Pokédex Version Améthyste
 Changement de type de certains Pokémon basé sur la réflexion du nouveau Pokédex Améthyste. Même si ces changements font parties, à la base, d'une réflexion plus globale, ils apportent un peu de variété sans dénaturer l'esprit original et vont sûrement donner plus d'intérêts à des Pokémons sous-utilisés. Ils apprennent des nouvelles attaques et CT/CS quand c’est cohérent.
 - **Roucool**, **Roucoups**, **Roucarnage**, **Piafabec** et **Rapasdepic** deviennent Vol
+
 Je n'ai jamais compris pourquoi GameFreak a toujours été réticent à faire des Pokémon Vol uniquement, 
 ce changement met en avant le fait que Doduo et Dodrio sont maintenant les seuls Normal/Vol, 
 ce qui visuellement leurs correspond bien.
 - **Canarticho** devient Combat/Vol
+
 Il m'a toujours semblé plus "agressif" qu'un type Normal et sa version de Paldea semble le confirmer.
 Il a aussi reçu les stats de son évolution de Paldea pour le rendre plus viable.
 - **Parasect** devient Insecte/Spectre
+
 Pour aller vers le lore où le champignon a entièrement pris le contrôle de son hôte maintenant décédé.
 - **Arbok** devient Poison/Ténèbres
+
 Intimidant, menaçant, lanceur d'acide et meilleurs ami de la Team Rocket, ce type lui va parfaitement et étoffe un peu les types des Rockets.
 - **Hypnomade** devient Psy/Ténèbres
+
 Quoi de plus méchant qu'un Pokémon qui attire les enfants dans les bois
 - **Fantominus**, **Spectrum** et **Ectoplasma** deviennent Spectre uniquement
+
 Ayant toujours cru que c'était déjà le cas, j'ai été choqué quand j'ai appris qu'ils avaient ce double type bizarre depuis toujours
 - **Akwakwak** devient Eau/Psy
+
 Fait la transition avec Psykokwak qui ne maîtrise pas ses pouvoirs et qui se révèlent avec son évolution
 - **Otaria** et **Lamantine** deviennent Glace
+
 Permet d'avoir un pure glace en génération 1 et lui donne donc un intérêt nouveau
 - **Léviator** devient Eau/Dragon
+
 Pourquoi ce n'est pas déjà le cas ? 
 En compensation, Magicarpe n'évolue qu'au niveau 30, faites le plein de Super Bonbons ;) 
 - **Kabuto** et **Kabutops** deviennent Roche/Insecte
+
 S'ils vivaient dans l'eau initialement, ils sont maintenant sur terre. 
 Ça les différencie aussi avec **Amonita**/**Amonistar** en termes de type.
 En échange, ils perdent leurs attaques Glace et obtiennent des attaques Insecte, plus en accord avec leurs stats. 
 - **Ptéra** devient Roche/Dragon
+
 Quand on regarde ce qu'est un Dragon pour GameFreak, on ne peut s'empêcher de penser, pourquoi pas Ptéra ? 
 Le fait qu'il soit dans l'équipe de Peter semble le confirmer. 
 
