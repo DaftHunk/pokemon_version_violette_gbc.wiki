@@ -44,7 +44,7 @@ Et non à ça :
 
 # Options de jouabilité 
 
-![Capture d’écran 2025-07-28 234654](https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a)
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
 
 ## Mode difficile
 - Les dresseurs sont plus difficiles, surtout après la Ligue
