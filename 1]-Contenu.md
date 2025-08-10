@@ -36,6 +36,8 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 
 - Nombreuses petites modifications du monde pour ajouter en détail
 <img width="160" height="144" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 211346" src="https://github.com/user-attachments/assets/612d8f51-5128-402d-b956-09ae8d82ebda" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 211803" src="https://github.com/user-attachments/assets/d3650383-fd19-44d7-9f67-2c41913962db" />
 
 - Tous les Pokémons visibles dans le monde ont maintenant leur propre sprite 2D
 <img width="160" height="144" alt="bgb00027" src="https://github.com/user-attachments/assets/b49ca87e-6dcf-45ec-95b3-44ced311bd60" />
@@ -56,11 +58,17 @@ Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public 
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213400" src="https://github.com/user-attachments/assets/53051a05-abbc-405b-ba7b-427753165f25" />
 
 - Refonte des emplacements des Légendaires comme ils étaient prévu initialement (comme le Volcan de Cramois'Ile qui devait contenir Sulfura) 
+Chaque légendaire a maintenant son propre donjon visuellement unique, utilise la musique de combat d'arène et ont chacun une petite animation en début de combat 
 <img width="160" height="144" alt="bgb00021" src="https://github.com/user-attachments/assets/56570031-e6c5-4e11-bf2e-70e3338fd6aa" />
 <img width="160" height="144" alt="bgb00022" src="https://github.com/user-attachments/assets/22b6b857-e4cb-411b-81e5-89acb6a1375a" />
 <img width="160" height="144" alt="bgb00024" src="https://github.com/user-attachments/assets/147d6e5a-d6a2-4862-aad6-178c38613a7a" />
 <img width="160" height="144" alt="bgb00025" src="https://github.com/user-attachments/assets/4a6eb20e-c0e1-4e33-9437-7b2f7815010c" />
 
+- La piste cyclable est maintenant un pont comme l'indiquait son emplacement et l'a confirmé HG/SS
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 211451" src="https://github.com/user-attachments/assets/686a90a6-2389-471d-9af2-1c13fa414bff" />
+
+- Ajout de dresseurs présent dans le code mais jamais utilisé comme le Prof Chen ou les Soldats
+<img width="160" height="144" alt="bgb00023" src="https://github.com/user-attachments/assets/83727386-a4f9-4a60-b708-9f8f1d4dda42" />
 
 ## Refonte de la progression
 - Maîtres d'arène plus forts
@@ -113,7 +121,10 @@ Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public 
 ## Extension de l'histoire
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série)
 - Ajout en jeu des rumeurs les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
-- Ajout de certains contenu de jaune comme Jessie et James et l'infirmière Joëlle
+- Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le 
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
+Bungalow d'Eté (sans le mini-jeu)
+
 - Possibilité de jouer un personnage féminin
 - Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
 - Amélioration des donjons des légendaires
