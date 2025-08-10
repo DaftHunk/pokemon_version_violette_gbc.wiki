@@ -16,8 +16,11 @@
 - Attaques/objets/Pokémons/lieux/noms etc remis en minuscule
 <img width="160" height="144" alt="bgb00011" src="https://github.com/user-attachments/assets/b3499427-0439-4d6f-a6f0-1708c4e548c1" />
 
-- Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
-<img width="160" height="144" alt="bgb00012" src="https://github.com/user-attachments/assets/8c082b44-ab31-4fa3-82ff-00eb62236688" />
+- Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus (Y compris venant de la version Space World 97)
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 205620" src="https://github.com/user-attachments/assets/7fbdfbba-5e16-471b-a9de-3798c9acb027" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 205806" src="https://github.com/user-attachments/assets/bcac7b74-5221-46f0-8d75-d46fccd96583" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 205825" src="https://github.com/user-attachments/assets/6bed3127-15e9-4c96-9bbe-1235f1061d0e" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 205920" src="https://github.com/user-attachments/assets/c3a0e75c-b2a4-46c9-9ccf-5bacd1bf2a3c" />
 
 - Changement de quelques tuiles du monde pour ceux de jaune
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
