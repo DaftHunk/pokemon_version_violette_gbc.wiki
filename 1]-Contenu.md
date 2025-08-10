@@ -13,7 +13,7 @@
 - Miniature uniques des Pokémons dans les menus
 <img width="160" height="144" alt="bgb00016" src="https://github.com/user-attachments/assets/c4e0703b-a9eb-4650-bb0b-20f606e19932" />
 
-- Remettre en minuscule les attaques/objets/Pokémons/lieux/noms etc.
+- Attaques/objets/Pokémons/lieux/noms etc remis en minuscule
 <img width="160" height="144" alt="bgb00011" src="https://github.com/user-attachments/assets/b3499427-0439-4d6f-a6f0-1708c4e548c1" />
 
 - Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
