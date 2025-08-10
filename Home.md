@@ -5,7 +5,7 @@ Bienvenue dans le wiki de Pokémon Version Violette, vous pouvez le parcourir de
 Romhack entièrement en français pour remasteriser le jeu sans le dénaturer. 
 L'idée est d'avoir le jeu comme on s'en rappelle et non comme il est réellement.
 
-![Version Violette](https://github.com/user-attachments/assets/7c973d0f-55a9-4af4-b191-e554f6870ff4)
+<img width="480" height="480" alt="Version Violette" src="https://github.com/user-attachments/assets/7c973d0f-55a9-4af4-b191-e554f6870ff4" />
 
 ## Pour plus d'infos ou en cas de support
 [Discord Chez Daft Hunk](https://discord.gg/ZatqJRXzCm)
