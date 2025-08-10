@@ -214,6 +214,10 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00026](https://github.com/user-attachments/assets/807fe063-9941-41fc-a56b-0f57142ca702)
 
 # Nouveaux modes de jeu 
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/fc649c2a-a436-4910-b92c-837d7502c814" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/049bd955-0946-4384-9990-8c9d0b6a880c" />
+
 ## Nouvelle partie +
 - Apparait après la ligue
 - Recommence une nouvelle partie de 0
@@ -222,9 +226,30 @@ Bungalow d'Eté (sans le mini-jeu)
 - Les récompenses des revanches des maîtres d'arène sont disponibles dès le début 
 - Pas de changement de gameplay mais libre à vous d'activer le mode Difficile ou le mode Nuzzlock qui sont compatibles
 
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
+
 ## Mode difficile
-https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#mode-difficile
+- S'active et se désactive à tout moment dans les options supplémentaires
+- Les dresseurs sont plus difficiles, surtout après la Ligue
+- Les IVs sont plus hauts
+- Les bonus des badges sont désactivés contre les dresseurs
+- La règle des coups critiques devient celle de Pokémon Stadium 
+- L'IA est un peu plus intelligente
+- Il est impossible d'utiliser rappel en combat
+- Les objets X sont 2 fois plus efficace
+- Les Stats Exp des ennemis sont toujours au maximum de leur niveau en mode difficile
+- Vous ne pouvez plus changer de Pokémon quand votre adversaire remplace son Pokémon KO en mode difficile
 ## Défi Nuzlocke
-https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#nuzlocke
+Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémentaires au joueur.
+- S'active et se désactive à tout moment dans les options supplémentaires
+- Un Pokémon qui se retrouve K.O. est considéré comme mort, et ne peut plus être utilisé (il sera Gelé et bloqué à 1pv pour toujours)
+- Vous ne pouvez capturer que le premier Pokémon sauvage que vous croisez dans chaque zone entière (le symbole **PK** apparaitra au dessus de ses PV)
+- Le mode ne commencera que lorsque vous aurez accès à vos premières Pokéballs
+- Il est obligatoire de renommer ses Pokémons afin de former des liens émotionnels plus forts avec eux
 ## Aléatoiriseurs
-https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#al%C3%A9atoiriseurs
+- S'active et se désactive à tout moment dans les options supplémentaires (il est conseillé de s'y tenir cependant)
+- 3 modes aléatoires, permettent de rendre l'aventure complètement inédite
+- Chaque nouvelle partie à sa propre liste de Pokémon générés aléatoirement
+- **Mode Dresseurs aléatoires** : rend les équipes des dresseurs lambda aléatoires mais garde à peu près la même rareté
+- **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
+- **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
