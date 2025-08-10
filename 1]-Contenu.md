@@ -29,6 +29,7 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
 
 - Attaque en couleur, colorisé par type. Permet en un coup d'œil de savoir de quel type est une attaque 
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 223830" src="https://github.com/user-attachments/assets/537d6c96-04d5-4366-9398-b4617d56c0e9" />
 
 - Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
 Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
@@ -41,6 +42,7 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 
 - Tous les Pokémons visibles dans le monde ont maintenant leur propre sprite 2D
 <img width="160" height="144" alt="bgb00027" src="https://github.com/user-attachments/assets/b49ca87e-6dcf-45ec-95b3-44ced311bd60" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 213316" src="https://github.com/user-attachments/assets/20949709-3bec-468b-a9ce-1095cfaa64b9" />
 
 ## Restauration de contenu coupé
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
@@ -69,6 +71,8 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 
 - Ajout de dresseurs présent dans le code mais jamais utilisé comme le Prof Chen ou les Soldats
 <img width="160" height="144" alt="bgb00023" src="https://github.com/user-attachments/assets/83727386-a4f9-4a60-b708-9f8f1d4dda42" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/7847338b-2b63-4e3e-bb5a-81f679cba2fa" />
+
 
 ## Refonte de la progression
 - Maîtres d'arène plus forts
@@ -87,16 +91,20 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 
 ## Equilibrage des combats
 - Ajout du type Acier et Ténèbres
+<img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
 - Ajout de quelques attaques de gen 2 pour que ces types soient plus intéressants à jouer 
-- Refonte des attaques en prenant appui sur les changements de gen 2
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 224300" src="https://github.com/user-attachments/assets/36fe9e24-f6d6-4809-9e24-492678582356" />
+- Refonte des attaques en prenant appui sur les changements de gen 2 
 - Changement d'effet de certaines attaques pour les nouvelles versions (triplattaque par ex)
 - Efficacité de type de gen 2
 - Changement de quelques CTs pour des plus utiles (ex lance-flamme à la place de cyclone)
 - Rééquilibrage des attaques, types, stats et niveaux : le but n'est pas d'être compétitif mais de rendre les choses plus intéressantes à jouer
+Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing)
 - Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon
 - Changer de Pokémon lorsqu'il est piégé, fait perdre le tour de celui qui l'a lancé 
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
 - Ajout du capadex, sorte de pokedex des capacités à collectionner
+
   
 ![bgb00013](https://github.com/user-attachments/assets/fe63d787-3ea6-4454-9267-34dab2b1bb7f)
 ![bgb00014](https://github.com/user-attachments/assets/012a58ac-00c3-408c-ada6-ec1eeafc2f33)
@@ -167,6 +175,8 @@ Bungalow d'Eté (sans le mini-jeu)
 - Un deuxième sac est disponible, appuyez sur **start** pour passer de l'un à l'autre
 - Maintenez **SELECT** puis **START** pour trier vos objets
 - Ajout d'une indication de l'espace de la boîte restante
+- Extension du nombre de caractères utilisables et ajout de certains manquant comme le "Ç"
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/8c3e6efc-536c-43e2-b5e2-5c199628c516" />
   
 ![bgb00015](https://github.com/user-attachments/assets/49c71c8e-a973-476f-af1e-7d9e1c3d93f6)
 ![bgb00011](https://github.com/user-attachments/assets/20e485ff-592a-485b-860c-a8d63224a8cc)
@@ -194,6 +204,8 @@ Bungalow d'Eté (sans le mini-jeu)
 - Appuyez sur **SELECT** en choisissant un Pokémon du Pokédex pour voir sa version Shiny
 - L'alarme de point de vie bas ne se joue maintenant que 3 fois
 - La pension donne maintenant de l'exp en fonction du nombre de badges
+- Ajout de divers effets sonores là où le jeu de base n'en avait pas
+- Il est maintenant possible de traverser les points de passage à vélo
 
 ![bgb00028](https://github.com/user-attachments/assets/1f2c94ce-03e5-40c1-a2b4-3f294ac78cbc)
 ![bgb00051](https://github.com/user-attachments/assets/5a04a8d3-e2b0-4b35-941d-4857cf5f4dc0)
