@@ -14,7 +14,11 @@ Active ou désactive les animations en combat
 # Configurations supplémentaires
 Vous pouvez y accéder en appuyant sur **Select** dans les options
 ## Audio
+Permet de choisir le type de sortie audio.
+**A noter :** les sons ayant été créés pour du Mono, ils peuvent rendre bizarre en Stéréo.
 ## Gamma
+Permet de corriger les couleurs qui sont beaucoup trop saturée sur les écrans LCD.
+Certains émulateur le corrige automatiquement (Comme BGB) mais beaucoup ne le gère pas ou ne le rende disponible qu'en version payante (Pizza Boy par exemple).
 Activez-le si votre jeu ressemble à ça :
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 143924" src="https://github.com/user-attachments/assets/f256ca95-9eb5-461b-977d-59895acb6129" />
