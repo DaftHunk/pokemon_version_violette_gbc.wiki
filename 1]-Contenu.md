@@ -26,7 +26,7 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234505" src="https://github.com/user-attachments/assets/86073ba2-f334-49c7-a56c-bdfef11f55ca" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234524" src="https://github.com/user-attachments/assets/51ff332e-f791-4500-a01a-80948a4105f0" />
 
-- Changement de quelques tuiles du monde pour ceux de jaune
+- Changement de quelques tuiles du monde pour celles de jaune
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
 
 - Changement du sprite de nage
@@ -52,8 +52,8 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
 
 - Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne (c'est ce qui explique que certains sprites de dos sont si moches)
-<img width="160" height="144" alt="bgb00019" src="https://github.com/user-attachments/assets/58ee14ce-28f7-4268-9017-e9632a9c6064" />
-<img width="160" height="144" alt="bgb00020" src="https://github.com/user-attachments/assets/c46bfecf-0dd4-4cb3-b836-3f2cd62f7d13" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 235019" src="https://github.com/user-attachments/assets/70e519bf-5361-4ceb-ba3d-e950aa394946" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 235042" src="https://github.com/user-attachments/assets/746241af-e3c9-4c13-a755-fb6c4ec880fb" />
 
 - Retraduction de certaines censures depuis la version Japonaise 
 <img width="160" height="144" alt="bgb00041" src="https://github.com/user-attachments/assets/249b3c53-7a74-45ae-8b95-c7a071b02316" />
