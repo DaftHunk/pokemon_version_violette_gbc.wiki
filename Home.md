@@ -8,6 +8,7 @@ L'idée est d'avoir le jeu comme on s'en rappelle et non comme il est réellemen
 <img width="480" height="480" alt="Version Violette" src="https://github.com/user-attachments/assets/7c973d0f-55a9-4af4-b191-e554f6870ff4" />
 
 ## Que contient Version Violette ?
+[Contenu](https://github.com/DaftHunk/pokemon_version_violette/wiki/1%5D-Contenu)
 
 ## Comment jouer ?
 [Installation et configuration](https://github.com/DaftHunk/pokemon_version_violette/wiki/2%5D-Installation-et-configuration)
