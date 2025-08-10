@@ -30,4 +30,4 @@ en
 ## Emulateurs déconseillés
 - Goomba, Visual Boy Advance, and VBA-M
 ## Configuration BGB
-Ajouter l'avance rapide : Clic droit -> Options -> Joypad -> coche "configure extra buttons" -> configure keyboard/game controller selon que vous jouez au clavier ou à la manette -> "fast forward"
+**Ajouter l'avance rapide** : Clic droit -> Options -> Joypad -> cochez "configure extra buttons" -> "configure keyboard/game controller" selon que vous jouez au clavier ou à la manette -> "fast forward"
