@@ -5,37 +5,54 @@
 - 60 fps !!!
 - Passage en mode couleur mais en gardant les palettes d'origines pour garder l'aspect nostalgique
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/5f234ef2-4c8d-4fee-96cc-73553f36cb1d" />
+
 - Mode de palette de couleur avancé, désactivable dans les options avancées
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220541" src="https://github.com/user-attachments/assets/9f863a6b-c3fb-405f-b8a2-6292c392f242" />
-<img width="160" height="144" alt="Capture d’écran 2025-08-08 220923" src="https://github.com/user-attachments/assets/2395ef82-c7dc-4e35-8a78-1e5b288f4064" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
+
 - Miniature uniques des Pokémons dans les menus
 <img width="160" height="144" alt="bgb00016" src="https://github.com/user-attachments/assets/c4e0703b-a9eb-4650-bb0b-20f606e19932" />
+
 - Remettre en minuscule les attaques/objets/Pokémons/lieux/noms etc.
 <img width="160" height="144" alt="bgb00011" src="https://github.com/user-attachments/assets/b3499427-0439-4d6f-a6f0-1708c4e548c1" />
+
 - Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
 <img width="160" height="144" alt="bgb00012" src="https://github.com/user-attachments/assets/8c082b44-ab31-4fa3-82ff-00eb62236688" />
+
 - Changement de quelques tuiles du monde pour ceux de jaune
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220923" src="https://github.com/user-attachments/assets/2395ef82-c7dc-4e35-8a78-1e5b288f4064" />
 
 - Changement du sprite de nage
-- Attaque en couleur
-- Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
-- Nombreuses petites modifications du monde pour ajouter en détail
 
-![bgb00009](https://github.com/user-attachments/assets/42526df1-47c3-4835-857c-7a6eba2a8315)
-![bgb00016](https://github.com/user-attachments/assets/35384b55-ec02-4bd3-a592-e0ac6be141ce)
-![bgb00019](https://github.com/user-attachments/assets/0907483b-b058-4c26-aa4b-ffadc826e40d)
-![bgb00027](https://github.com/user-attachments/assets/d4ad4449-e397-4da4-80f4-76525e0205dd)
-![bgb00031](https://github.com/user-attachments/assets/f808f509-3233-460f-a631-6eb7e0a3f6c3)
-![bgb00052](https://github.com/user-attachments/assets/e82c0dba-7bbe-4819-a623-ac42c049679d)
+- Attaque en couleur
+
+- Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
+<img width="160" height="144" alt="bgb00052" src="https://github.com/user-attachments/assets/5a244349-cd54-47aa-8bd7-7a02e49cc67b" />
+
+- Nombreuses petites modifications du monde pour ajouter en détail
+<img width="478" height="431" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
 
 ## Restauration de contenu coupé
-- Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace
-- Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
+Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
+
 - Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne (c'est ce qui explique que certains sprites de dos sont si moches)
 <img width="160" height="144" alt="bgb00019" src="https://github.com/user-attachments/assets/58ee14ce-28f7-4268-9017-e9632a9c6064" />
 <img width="160" height="144" alt="bgb00020" src="https://github.com/user-attachments/assets/c46bfecf-0dd4-4cb3-b836-3f2cd62f7d13" />
-- 
+
+- Retraduction de certaines censures depuis la version Japonaise 
+<img width="160" height="144" alt="bgb00041" src="https://github.com/user-attachments/assets/249b3c53-7a74-45ae-8b95-c7a071b02316" />
+<img width="160" height="144" alt="bgb00042" src="https://github.com/user-attachments/assets/3d03e867-da2f-4157-97bd-69f6532c1f26" />
+
+- Restauration et utilisation de tuiles coupée avant la sortie du jeu
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 213517" src="https://github.com/user-attachments/assets/a90b1821-9a8e-42cc-aa21-920279218bba" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 213400" src="https://github.com/user-attachments/assets/53051a05-abbc-405b-ba7b-427753165f25" />
+
+- Refonte des emplacements des Légendaires comme ils étaient prévu initialement (comme le Volcan de Cramois'Ile qui devait contenir Sulfura) 
+<img width="160" height="144" alt="bgb00021" src="https://github.com/user-attachments/assets/56570031-e6c5-4e11-bf2e-70e3338fd6aa" />
+<img width="160" height="144" alt="bgb00022" src="https://github.com/user-attachments/assets/22b6b857-e4cb-411b-81e5-89acb6a1375a" />
+<img width="160" height="144" alt="bgb00024" src="https://github.com/user-attachments/assets/147d6e5a-d6a2-4862-aad6-178c38613a7a" />
+<img width="160" height="144" alt="bgb00025" src="https://github.com/user-attachments/assets/4a6eb20e-c0e1-4e33-9437-7b2f7815010c" />
+
 
 ## Refonte de la progression
 - Maîtres d'arène plus forts
@@ -88,8 +105,6 @@
 ## Extension de l'histoire
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série)
 - Ajout en jeu des rumeurs les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
-- Ajout de certains contenus coupé avant la sortie du jeu
-- Retraduction de certaines censures depuis la version Japonaise 
 - Ajout de certains contenu de jaune comme Jessie et James et l'infirmière Joëlle
 - Possibilité de jouer un personnage féminin
 - Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
