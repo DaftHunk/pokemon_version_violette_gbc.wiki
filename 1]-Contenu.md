@@ -130,6 +130,8 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ## Refonte de la pêche
 - Diverse zones de pêche avec accès progressif selon la qualité des cannes
 - Les cannes sont accessibles beaucoup plus tôt
+<img width="160" height="144" alt="bgb00039" src="https://github.com/user-attachments/assets/e6519f36-6e10-466e-a334-cd139076f9f3" />
+
 - La Canne à Pêche ne trouve rien que 25% du temps, au lieu de 50%
 ## Modification des échanges en jeu
 - Les échanges en jeu utilisent maintenant la musique d'échange entre joueurs
@@ -182,6 +184,8 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 - Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
 - Refonte de la rencontre avec la mère d'Osselait
 - Refonte du Dojo Karaté avec un combat de Maître unique pour mieux refléter le fait que ce soit l'ancienne arène de Safrania
+<img width="160" height="144" alt="koichi" src="https://github.com/user-attachments/assets/599b3707-98d8-4c07-9d73-d1634d1f0981" />
+
 - Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir ! (Crédit Color engine PureRGB) 
 
 ## Ajouts tiré des nouvelles génération
@@ -227,26 +231,50 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - Ajout d'icône attrapé/genre en combat
 - Ajout d'une barre d'expérience en combat
 - Vous pouvez fuir les combats de dresseurs (compte comme un hors-jeu)
+<img width="160" height="144" alt="bgb00020" src="https://github.com/user-attachments/assets/ce6be1c9-8fc9-443d-bfa5-dc9c25669c26" />
+
 - Ajout de nouveaux messages pour les dégâts x4 "C'est hyper efficace!" ou 1/4 "C'est vraiment pas très efficace..."
 ## Sac
 - Ajout d'un système de description des objets et des attaques des CTs
+<img width="160" height="144" alt="bgb00017" src="https://github.com/user-attachments/assets/d5baf0c0-d8e0-41ad-920c-6fb07453f8e6" />
+
 - Affichage du nom de la capacités dans le nom de la CT
+<img width="160" height="144" alt="bgb00029" src="https://github.com/user-attachments/assets/2b9d4126-65f7-49c4-8d14-965af78e0d2a" />
+
 - Maintenez **SELECT** puis **START** pour trier vos objets
 - Un deuxième sac est disponible, appuyez sur **start** pour passer de l'un à l'autre
 ## Boîte PC
 - Ajout d'une indication de l'espace de la boîte restante
+<img width="160" height="144" alt="bgb00043" src="https://github.com/user-attachments/assets/5fdb5eab-8099-488c-8968-d6a377870fa3" />
+
 - Léo vous donnera accès à un Bipeur pour changer de boîte PC à distance
+<img width="160" height="144" alt="bgb00044" src="https://github.com/user-attachments/assets/0f3dcd73-cdad-4ff4-bfb4-877b18eca334" />
+
 - Notification quand la boite du PC est pleine
+- Passez en mode consultation avec SELECT pour inspecter les Pokémons d'un boîte alors que votre équipe est pleine
+- Vous pouvez cacher le message de changement boîte 
+
 ## Pokédex 
 - Le pokédex affiche maintenant les capacités apprises par niveau par Pokémon !
+<img width="160" height="144" alt="bgb00015" src="https://github.com/user-attachments/assets/47289291-2828-4e79-b798-26b88e7fb6d5" />
+
 - La carte est maintenant stockée dedans
+<img width="160" height="144" alt="bgb00011" src="https://github.com/user-attachments/assets/00b3ca67-3ac5-4db2-841d-aa93117f79d0" />
+
 - Refonte et correction de la fonction **zone** du Pokédex
 - Appuyez sur **SELECT** en choisissant un Pokémon du Pokédex pour voir sa version Shiny
+- Affiche les stats de base des Pokémons
+<img width="160" height="144" alt="bgb00012" src="https://github.com/user-attachments/assets/4afba033-5fb9-4af6-8597-861808b5eb01" />
+
 ## Modification du menu des stats
 - Si vous consultez les stats en combat, elles afficheront les stats actuelles selon les bonus et malus du combat
 - Tous les écrans de stats sont maintenant accessibles dans le PC et en combat
 - Ajout d'un écran pour consulter les IV (Ils sont sur 15 dans cette génération)
+<img width="160" height="144" alt="Capture d’écran 2025-08-11 001445" src="https://github.com/user-attachments/assets/3721ed9f-9d10-450d-8d65-f36c87d60350" />
+
 - Ajout d'un écran pour consulter les EV et conversion de leur valeur pour correspondre à leur équivalent moderne (63 max par stat)
+<img width="160" height="144" alt="Capture d’écran 2025-08-11 001445" src="https://github.com/user-attachments/assets/91c387e7-c9a1-4e55-903a-f3282aa2173d" />
+
 - Vous pouvez maintenant passer d'un Pokémon à l'autre avec les touches Haut/Bas
 - Vous pouvez quitter directement le menu avec B
 ## Divers
@@ -255,8 +283,29 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 
 - Ajout du nom du lieu dans le menu sauvegarder et continuer
 - Après la ligue, affiche à combien de revanches vous en êtes
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/d7ab70b8-793f-4594-be6c-57fdbcf7b531" />
 
 # Qualité de vie 
+## Raccourcis
+- Action rapide : appuyez sur **SELECT** pour utiliser les CS automatiquement selon le contexte
+- Appuyez sur **SELECT** en maintenant **A** pour utiliser rapidement le vélo ou votre meilleure canne
+## Déplacement 
+- Il est maintenant possible de traverser les points de passage à vélo
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 225606" src="https://github.com/user-attachments/assets/7af75c1c-ddb8-4e32-ad8c-bdb644d946f3" />
+
+- Légère diminution du taux de rencontre du Mont Sélénite et de la Grotte
+- Appuyez sur **B** pour sprinter, fonctionne à pied, à vélo et sur l'eau !
+- Accès plus simple au centre Pokémon de Parmanie
+<img width="160" height="144" alt="bgb00026" src="https://github.com/user-attachments/assets/2f2fbaf4-c387-41cf-b3c0-b121c62db5df" />
+
+- Les tuiles qui vous font tourner sont plus rapides
+## Magasins
+- Achat par 10 ou max
+- Refonte des objets disponibles en magasin, il est maintenant très intéressant de voir ce qu'ils proposent car ils sont tous différents
+<img width="160" height="144" alt="bgb00028" src="https://github.com/user-attachments/assets/f49b14d3-2bc3-4d04-9736-44f28bd3e955" />
+
+- Toutes les CTs et les pierres d'évolutions sont disponibles à l'achat
+## Divers
 - La plupart des bugs et crash corrigés
 - Les CS peuvents être apprises dans un 5ème emplacement temporaire (mais ne sera du coup pas dispo en combat)
 - Le Cherch-objet a complètement été refait et corrigé
@@ -264,19 +313,6 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - L'alarme de point de vie bas ne se joue maintenant que 3 fois
 - La pension donne maintenant de l'exp en fonction du nombre de badges
 - Ajout de divers effets sonores là où le jeu de base n'en avait pas
-## Raccourcis
-- Action rapide : appuyez sur **SELECT** pour utiliser les CS automatiquement selon le contexte
-- Appuyez sur **SELECT** en maintenant **A** pour utiliser rapidement le vélo ou votre meilleure canne
-## Déplacement 
-- Il est maintenant possible de traverser les points de passage à vélo
-- Légère diminution du taux de rencontre du Mont Sélénite et de la Grotte
-- Appuyez sur **B** pour sprinter, fonctionne à pied, à vélo et sur l'eau !
-- Accès plus simple au centre Pokémon de Parmanie
-- Les tuiles qui vous font tourner sont plus rapides
-## Magasins
-- Achat par 10 ou max
-- Refonte des objets disponibles en magasin, il est maintenant très intéressant de voir ce qu'ils proposent car ils sont tous différents
-- Toutes les CTs et les pierres d'évolutions sont disponibles à l'achat
 
 # Nouveaux modes de jeu 
 
