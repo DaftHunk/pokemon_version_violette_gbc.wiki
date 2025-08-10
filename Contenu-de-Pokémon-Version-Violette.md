@@ -1,4 +1,4 @@
-# Contenu 
+# Contenu de Pokémon Version Violette
 ## Changements graphiques
 - 60 fps !!!
 - Miniature uniques des Pokémons dans les menus
