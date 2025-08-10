@@ -6,6 +6,7 @@ Active ou désactive les animations en combat
 ## Style combat
 - **Choix** : permet de choisir si vous voulez changer de Pokémon après avoir mis K.O. votre adversaire (/!\ rend le jeu beaucoup plus simple)
 - **Défini** : vous avez les mêmes règle de changement que les adversaires (Conseillé)
+
 **A noter :** en **mode difficile**, le style **Défini** est imposé quelque soit votre choix ici.
 # Configurations supplémentaires
 Vous pouvez y accéder en appuyant sur **Select** dans les options
