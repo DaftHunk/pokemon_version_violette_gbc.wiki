@@ -30,7 +30,7 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
 
 - Changement du sprite de nage
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 234651" src="https://github.com/user-attachments/assets/b1d7927e-dd3a-4210-b39e-6b1bc1712f26" />
 
 - Attaque en couleur, colorisé par type. Permet en un coup d'œil de savoir de quel type est une attaque 
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223830" src="https://github.com/user-attachments/assets/537d6c96-04d5-4366-9398-b4617d56c0e9" />
@@ -137,6 +137,8 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ## Ajouts tiré de l'univers autour du jeu
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
 - Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
+
 - Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
 
