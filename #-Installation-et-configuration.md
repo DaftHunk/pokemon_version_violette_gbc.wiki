@@ -16,7 +16,7 @@ en
 **pokemon_version_violette.gbc**
 ## Version pré-patchée
 - Vous pouvez télécharger directement la rom pré-patchée sur mon [Discord](https://discord.gg/ZatqJRXzCm)
-- Dans **#infos-générales**, réagissez avec le badge <img width="16" height="16" alt="321f53d23aaed0465f1288b5b3deeeeb" src="https://github.com/user-attachments/assets/69bceea8-28ae-4c40-bec0-66a5e046a181" /> pour voir tout ce qui concerne **Pokémon Version Violette**
+- Dans **#infos-générales**, réagissez avec le badge <img width="20" height="20" alt="321f53d23aaed0465f1288b5b3deeeeb" src="https://github.com/user-attachments/assets/69bceea8-28ae-4c40-bec0-66a5e046a181" /> pour voir tout ce qui concerne **Pokémon Version Violette**
 - La dernière version sera toujours dispo dans **#mises-à-jour**
 
 # Emulation
