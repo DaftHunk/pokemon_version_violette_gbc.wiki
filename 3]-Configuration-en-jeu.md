@@ -1,4 +1,7 @@
 # Configuration de base
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 150843" src="https://github.com/user-attachments/assets/35d6b62e-4b04-427a-8b51-f6c38038e754" />
+
 ## Vit. texte
 Contrôle la vitesse du texte, il est conseillé de le laisser à **3**
 ## Animation combat
