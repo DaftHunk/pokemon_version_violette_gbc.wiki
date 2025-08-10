@@ -11,6 +11,9 @@ Active ou désactive les animations en combat
 - **Défini** : vous avez les mêmes règle de changement que les adversaires (Conseillé)
 
 **A noter :** en **mode difficile**, le style **Défini** est imposé quelque soit votre choix ici.
+
+
+
 # Configurations supplémentaires
 Vous pouvez y accéder en appuyant sur **Select** dans les options
 ## Audio
@@ -41,6 +44,8 @@ Et non à ça :
 
 - **Non** : Style plus proche du jeu original (2 couleurs max)
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/2c16d86a-5bb5-46b0-8a3d-61c4b5e532e6" />
+
+
 
 # Options de jouabilité 
 
