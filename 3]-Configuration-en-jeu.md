@@ -15,7 +15,13 @@ Active ou désactive les animations en combat
 Vous pouvez y accéder en appuyant sur **Select** dans les options
 ## Audio
 Permet de choisir le type de sortie audio.
+
 **A noter :** les sons ayant été créés pour du Mono, ils peuvent rendre bizarre en Stéréo.
+
+## FPS
+Permet de passer entre 60 et 30 fps.
+## Texte inst.
+Permet de rendre le texte instantané.
 ## Gamma
 Permet de corriger les couleurs qui sont beaucoup trop saturée sur les écrans LCD.
 Certains émulateur le corrige automatiquement (Comme BGB) mais beaucoup ne le gère pas ou ne le rende disponible qu'en version payante (Pizza Boy par exemple).
@@ -28,6 +34,14 @@ Et non à ça :
 <img width="160" height="144" alt="bgb00009" src="https://github.com/user-attachments/assets/8e393571-d7a8-4283-a57f-87edcd320bb4" />
 
 /!\ La différence ne se verra qu'en jeu, l'intro ne sera pas modifiée.
+
+## Palette comp.
+- **Oui** : Permet de passer en mode de couleur complet style 2ème génération (plusieurs couleurs à l'écran)
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220541" src="https://github.com/user-attachments/assets/c94cb0df-ebe8-48fe-8b56-66b356424eb6" />
+
+- **Non** : Style plus proche du jeu original (2 couleurs max)
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/2c16d86a-5bb5-46b0-8a3d-61c4b5e532e6" />
+
 # Options de jouabilité 
 
 ![Capture d’écran 2025-07-28 234654](https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a)
