@@ -6,8 +6,8 @@ Bienvenue dans le wiki de Pokémon Version Violette, vous pouvez le parcourir de
 
 Pour plus d'infos ou en cas de support :
 
-<dl><iframe src="https://discord.com/widget?id=1359457533617770566&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe></dl>
+[Discord Chez Daft Hunk](https://discord.gg/ZatqJRXzCm)
 
 Bloqué ou besoin d'infos précises ? Consultez la documentation complète (Attention aux divulgâchage!) :
 
-https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing
+[Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing) 
