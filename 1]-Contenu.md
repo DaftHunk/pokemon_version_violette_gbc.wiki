@@ -1,7 +1,6 @@
-# Contenu de Pokémon Version Violette
+# Changements graphiques
 <img width="160" height="144" alt="bgb00009" src="https://github.com/user-attachments/assets/0e76c2c4-dba0-45eb-b3dc-ea08e291b07e" />
 
-## Changements graphiques
 - 60 fps !!!
 - Passage en mode couleur mais en gardant les palettes d'origines pour garder l'aspect nostalgique
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/5f234ef2-4c8d-4fee-96cc-73553f36cb1d" />
@@ -44,7 +43,7 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 <img width="160" height="144" alt="bgb00027" src="https://github.com/user-attachments/assets/b49ca87e-6dcf-45ec-95b3-44ced311bd60" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213316" src="https://github.com/user-attachments/assets/20949709-3bec-468b-a9ce-1095cfaa64b9" />
 
-## Restauration de contenu coupé
+# Restauration de contenu coupé
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
 
 - Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne (c'est ce qui explique que certains sprites de dos sont si moches)
@@ -73,8 +72,7 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 <img width="160" height="144" alt="bgb00023" src="https://github.com/user-attachments/assets/83727386-a4f9-4a60-b708-9f8f1d4dda42" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/7847338b-2b63-4e3e-bb5a-81f679cba2fa" />
 
-
-## Refonte de la progression
+# Refonte de la progression
 - Maîtres d'arène plus forts
 - Tous les dresseurs peuvent être affronté à loisir
 - Nivellement dynamique des arènes 4,5 et 6 pour pouvoir les faires dans l'ordre qu'on veut 
@@ -89,7 +87,7 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 ![bgb00035](https://github.com/user-attachments/assets/bf615c6a-fb56-4ef5-b165-917a714fe6d5)
 
 
-## Equilibrage des combats
+# Equilibrage des combats
 - Ajout du type Acier et Ténèbres
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
 - Ajout de quelques attaques de gen 2 pour que ces types soient plus intéressants à jouer 
@@ -111,7 +109,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ![bgb00036](https://github.com/user-attachments/assets/3f245e82-080a-46dc-93fd-3ae283feb404)
 ![bgb00037](https://github.com/user-attachments/assets/12d039d5-e888-4789-99d2-dc31951025cf)
 
-## Refonte des Pokémons disponibles
+# Refonte des Pokémons disponibles
 - Tous les Pokémons sont disponibles et sont placés de manière cohérente et intéressante
 - Ajout de 10 Pokémons de génération 2 qui font sens dans l'univers
 - Cela fait donc 161 Pokémons à capturer !
@@ -126,7 +124,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ![bgb00039](https://github.com/user-attachments/assets/185625e1-5257-498f-a80c-4241ccd5854d)
 ![bgb00040](https://github.com/user-attachments/assets/71a69528-96cb-468a-8b86-f496a62c23ed)
 
-## Extension de l'histoire
+# Extension de l'histoire
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série)
 - Ajout en jeu des rumeurs les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
 - Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le 
@@ -147,7 +145,7 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00025](https://github.com/user-attachments/assets/3952ed2b-aacd-4afa-84a3-18096d0eca5b)
 ![bgb00021](https://github.com/user-attachments/assets/cbd6a6ea-97ff-4707-8036-0876905c6c56)
 
-## Contenu après ligue des quatres
+# Contenu après ligue des quatres
 - Réaffrontez les maîtres d'arène et la ligue au maximum de leur potentiel !
 - Ajout de 5 nouveaux dresseurs tirés du lore et de l'anime disponible après la ligue
 - Tous les dresseurs seront nivelés à votre niveau
@@ -160,7 +158,7 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00030](https://github.com/user-attachments/assets/a8175fff-0303-4f19-a517-db32951ce6ca)
 ![Capture d’écran 2025-05-21 152848](https://github.com/user-attachments/assets/159de53a-473c-488f-9a3e-97acb7cfdad6)
 
-## Interface améliorée
+# Interface améliorée
 - Le pokédex affiche maintenant les capacités apprises par niveau par Pokémon !
 - La carte est maintenant stockée dedans
 - Ajout d'icône attrapé/genre en combat
@@ -185,7 +183,7 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00043](https://github.com/user-attachments/assets/8e25d9ea-b0a4-4a95-a139-b74f38362eb0)
 ![bgb00044](https://github.com/user-attachments/assets/7f6b5572-0235-45f1-af0e-284fa8882f1b)
 
-## Qualité de vie 
+# Qualité de vie 
 - La plupart des bugs et crash corrigés
 - Achat par 10 ou max
 - Accès plus simple au centre Pokémon de Parmanie
@@ -215,9 +213,6 @@ Bungalow d'Eté (sans le mini-jeu)
 
 # Nouveaux modes de jeu 
 
-<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/fc649c2a-a436-4910-b92c-837d7502c814" />
-<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/049bd955-0946-4384-9990-8c9d0b6a880c" />
-
 ## Nouvelle partie +
 - Apparait après la ligue
 - Recommence une nouvelle partie de 0
@@ -226,7 +221,8 @@ Bungalow d'Eté (sans le mini-jeu)
 - Les récompenses des revanches des maîtres d'arène sont disponibles dès le début 
 - Pas de changement de gameplay mais libre à vous d'activer le mode Difficile ou le mode Nuzzlock qui sont compatibles
 
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/fc649c2a-a436-4910-b92c-837d7502c814" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/049bd955-0946-4384-9990-8c9d0b6a880c" />
 
 ## Mode difficile
 - S'active et se désactive à tout moment dans les options supplémentaires
@@ -253,3 +249,5 @@ Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémenta
 - **Mode Dresseurs aléatoires** : rend les équipes des dresseurs lambda aléatoires mais garde à peu près la même rareté
 - **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
 - **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
