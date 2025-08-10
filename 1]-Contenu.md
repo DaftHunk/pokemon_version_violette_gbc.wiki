@@ -90,24 +90,24 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 # Equilibrage des combats
 - Ajout du type Acier et Ténèbres
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
-- Ajout de quelques attaques de gen 2 pour que ces types soient plus intéressants à jouer 
+- Ajout de quelques attaques de nouvelle génération pour que ces types soient plus intéressants à jouer et que certains types soient plus intéressant (insecte et poison par exemple)
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 224300" src="https://github.com/user-attachments/assets/36fe9e24-f6d6-4809-9e24-492678582356" />
-- Refonte des attaques en prenant appui sur les changements de gen 2 
+- Refonte des attaques en prenant appui sur les changements de génération 6 et changement du type de certaines d'entre elles 
 - Changement d'effet de certaines attaques pour les nouvelles versions (triplattaque par ex)
-- Efficacité de type de gen 2
+- Efficacité de type de génération 2
 - Changement de quelques CTs pour des plus utiles (ex lance-flamme à la place de cyclone)
 - Rééquilibrage des attaques, types, stats et niveaux : le but n'est pas d'être compétitif mais de rendre les choses plus intéressantes à jouer
 Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing)
 - Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon
-- Changer de Pokémon lorsqu'il est piégé, fait perdre le tour de celui qui l'a lancé 
+- Tous les dresseurs spéciaux ont maintenant des équipes avec toutes leurs compétences choisies à la main pour qu'ils se battent à armes égales (toujours dans le respect de ce qu'ils peuvent apprendre à leur niveau)
+- Certains dresseurs ont même compris comment fonctionne les CTs !
+- Refonte des compétences de piégeage, elles durent maintenant entre 2 et 3 tours mais font plus de dégâts et sont un peu plus précises
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
+- Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir) (Adapté de PureRGB)
 - Ajout du capadex, sorte de pokedex des capacités à collectionner
 
-  
-![bgb00013](https://github.com/user-attachments/assets/fe63d787-3ea6-4454-9267-34dab2b1bb7f)
-![bgb00014](https://github.com/user-attachments/assets/012a58ac-00c3-408c-ada6-ec1eeafc2f33)
-![bgb00036](https://github.com/user-attachments/assets/3f245e82-080a-46dc-93fd-3ae283feb404)
-![bgb00037](https://github.com/user-attachments/assets/12d039d5-e888-4789-99d2-dc31951025cf)
+<img width="160" height="144" alt="bgb00013" src="https://github.com/user-attachments/assets/be62a418-0689-4a39-8903-f5b2d546a252" />
+<img width="160" height="144" alt="bgb00014" src="https://github.com/user-attachments/assets/e0cf9c19-b40d-43b2-98b9-5db545f6750c" />
 
 # Refonte des Pokémons disponibles
 ## Rencontres sauvages
@@ -115,44 +115,49 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Ajout de 15 Pokémons de génération 2 qui font sens dans l'univers
 - Cela fait donc 166 Pokémons à capturer !
 - Ajout d'évolution de manière naturelle pour les Pokémons n'évoluant que par échange
-- Refonte de la pêche
-- Refonte du parc safari
 - Refonte des apprentissages de capacités de certains Pokémons (Dracaufeu peut apprendre Vol !) en prenant comme base la génération 6
 - Refonte des stats des Pokémons en prenant appui sur les changements de génération 2
+## Refonte du parc safari
+- Moins aléatoire et frustrant
+- Plus de Pokémon disponibles
+- Ajout d'un événement spécial après la ligue
+## Refonte de la pêche
+- Diverse zones de pêche avec accès progressif selon la qualité des cannes
 - Les cannes sont accessibles beaucoup plus tôt
+- La Canne à Pêche ne trouve rien que 25% du temps, au lieu de 50%
 ## Modification des échanges en jeu
 - Les échanges en jeu utilisent maintenant la musique d'échange entre joueurs
 - Refonte des échanges disponibles pour être beaucoup plus intéressant
 - Restauration d'un échange coupé avant la sortie du jeu
 - Ajout d'un nom de PNJ d'échange (au lieu de "Dres.")
 - Les surnoms de Pokémon échangés sont en minuscule et un d'en eux à été renommé (la VF utilisait la version Japonaise)
-  
-![bgb00038](https://github.com/user-attachments/assets/9773c9d5-fbba-447d-9fc5-08d8c1144ffa)
-![bgb00039](https://github.com/user-attachments/assets/185625e1-5257-498f-a80c-4241ccd5854d)
-![bgb00040](https://github.com/user-attachments/assets/71a69528-96cb-468a-8b86-f496a62c23ed)
 
 # Extension de l'histoire
+## Ajouts tiré de l'univers autour du jeu
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
 - Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
 - Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
 
+- Ajout de nombreux easters eggs qui ne sortent pas de l'univers du jeu
+- Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
+- Refonte de la rencontre avec la mère d'Osselait
+- Refonte du Dojo Karaté avec un combat de Maître unique pour mieux refléter le fait que ce soit l'ancienne arène de Safrania
+- Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir ! (Crédit Color engine PureRGB) 
+
+## Ajouts tiré des nouvelles génération
 - Possibilité de jouer un personnage féminin
 <img width="160" height="144" alt="Fille" src="https://github.com/user-attachments/assets/d473985a-c5a2-426b-a1dd-0053d58593b9" />
 
 - Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
-- Ajout de nombreux easters eggs qui ne sortent pas de l'univers du jeu
-- Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
-- Refonte de la rencontre avec la mère d'Osselait
-  
-![bgb00022](https://github.com/user-attachments/assets/b5c69975-a80c-453f-b42f-e54e7dcb5611)
-![bgb00023](https://github.com/user-attachments/assets/a2b99045-7617-404a-807b-044af77d1f23)
-![bgb00041](https://github.com/user-attachments/assets/d3a4ab5e-3ca8-4908-9670-996a9ce0cd61)
-![bgb00042](https://github.com/user-attachments/assets/06f75e91-b23d-4901-90bc-420f921bddb5)
-
-![bgb00024](https://github.com/user-attachments/assets/ae6b4be9-0c78-4d47-946b-379d48307466)
-![bgb00025](https://github.com/user-attachments/assets/3952ed2b-aacd-4afa-84a3-18096d0eca5b)
-![bgb00021](https://github.com/user-attachments/assets/cbd6a6ea-97ff-4707-8036-0876905c6c56)
+## Refonte de la Route Victoire
+- C'est maintenant une zone de défi assez corsé qui nécessitera de bien se préparer avant de tenter de la traverser ! 
+- Ajouts et modification des dresseurs présents pour qu'ils représentent chacun le meilleur de leur catégorie
+- Changement de leur placement pour qu'ils ne soient plus esquivables
+- Quand vous sortez de la grotte (KO, tp ou autre), ils sont de nouveau activés, vous devez donc passer la zone d'une traite !
+- J'ai désactivé la remise à zéro des puzzles en contrepartie pour ne pas avoir à les refaire
+- Refonte des Routes 22 et 23 pour les rendre plus intéressants et cohérents visuellement
+- Quelques changements de la position des objets cachés pour les rendre un peu plus évidents 
 
 # Contenu après ligue des quatres
 La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
@@ -177,9 +182,6 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - Dans les souterrains deux pnjs générant des combats sont disponibles
 - L'Océane revient avec un tournois organisé dans les cuisines
 - Les dialogues du Bourg Palette changent
-  
-![bgb00030](https://github.com/user-attachments/assets/a8175fff-0303-4f19-a517-db32951ce6ca)
-![Capture d’écran 2025-05-21 152848](https://github.com/user-attachments/assets/159de53a-473c-488f-9a3e-97acb7cfdad6)
 
 # Interface améliorée
 - Le pokédex affiche maintenant les capacités apprises par niveau par Pokémon !
@@ -198,13 +200,10 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - Ajout d'une indication de l'espace de la boîte restante
 - Extension du nombre de caractères utilisables et ajout de certains manquant comme le "Ç"
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/8c3e6efc-536c-43e2-b5e2-5c199628c516" />
-  
-![bgb00015](https://github.com/user-attachments/assets/49c71c8e-a973-476f-af1e-7d9e1c3d93f6)
-![bgb00011](https://github.com/user-attachments/assets/20e485ff-592a-485b-860c-a8d63224a8cc)
-![bgb00012](https://github.com/user-attachments/assets/220be056-7034-4c85-9140-42d0cb0e9df4)
-![bgb00017](https://github.com/user-attachments/assets/8bd3f998-11b6-4934-95cb-57c93695ceee)
-![bgb00043](https://github.com/user-attachments/assets/8e25d9ea-b0a4-4a95-a139-b74f38362eb0)
-![bgb00044](https://github.com/user-attachments/assets/7f6b5572-0235-45f1-af0e-284fa8882f1b)
+
+- Ajout du nom du lieu dans le menu sauvegarder et continuer (Crédit Engezerstorung)
+- Après la ligue, affiche à combien de revanches vous en êtes
+
 
 # Qualité de vie 
 - La plupart des bugs et crash corrigés
@@ -227,12 +226,8 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - La pension donne maintenant de l'exp en fonction du nombre de badges
 - Ajout de divers effets sonores là où le jeu de base n'en avait pas
 - Il est maintenant possible de traverser les points de passage à vélo
-
-![bgb00028](https://github.com/user-attachments/assets/1f2c94ce-03e5-40c1-a2b4-3f294ac78cbc)
-![bgb00051](https://github.com/user-attachments/assets/5a04a8d3-e2b0-4b35-941d-4857cf5f4dc0)
-![bgb00010](https://github.com/user-attachments/assets/0261ecc5-e7af-40ac-ad38-6e731343117c)
-![bgb00020](https://github.com/user-attachments/assets/798a0468-60f0-4f25-974f-1e5fa34c9bc4)
-![bgb00026](https://github.com/user-attachments/assets/807fe063-9941-41fc-a56b-0f57142ca702)
+- Ajout de nouveaux messages pour les dégâts x4 "C'est hyper efficace!" ou 1/4 "C'est vraiment pas très efficace..."
+- Légère diminution du taux de rencontre du Mont Sélénite et de la Grotte
 
 # Nouveaux modes de jeu 
 
