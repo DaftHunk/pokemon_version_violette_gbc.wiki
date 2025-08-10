@@ -14,7 +14,7 @@ Active ou désactive les animations en combat
 
 
 # Configurations supplémentaires
-Vous pouvez y accéder en appuyant sur **Select** dans les options
+Vous pouvez y accéder en appuyant sur **Select** dans les options.
 ## Audio
 Permet de choisir le type de sortie audio.
 
@@ -73,3 +73,11 @@ Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémenta
 - **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
 - **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
 
+# Lecteur Musique
+Vous pouvez y accéder en appuyant sur **Select** dans les options supplémentaires.
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/000b22fd-14e9-4aa1-b39c-a09526815874" />
+
+- Permet de choisir parmi toutes les musiques du jeu et de les jouer
+- Persiste en jeu tant que vous ne passer pas dans une zone avec une nouvelle musique
+- Permet, entre autre, de remplacer la musique de la bicyclette
