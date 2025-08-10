@@ -23,6 +23,7 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
 
 - Changement du sprite de nage
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
 
 - Attaque en couleur
 
