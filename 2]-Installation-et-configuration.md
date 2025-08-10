@@ -1,5 +1,5 @@
 # Installation
-## Patcher sois-même
+## Patcher soi-même
 - Vous avez besoin d'une rom de **Pokemon Blue US**
 
 *File/ROM SHA-1: D7037C83E1AE5B39BDE3C30787637BA1D4C48CE2*
