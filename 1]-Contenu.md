@@ -28,9 +28,10 @@
 - Changement du sprite de nage
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
 
-- Attaque en couleur
+- Attaque en couleur, colorisé par type. Permet en un coup d'œil de savoir de quel type est une attaque 
 
 - Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
+Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
 <img width="160" height="144" alt="bgb00052" src="https://github.com/user-attachments/assets/5a244349-cd54-47aa-8bd7-7a02e49cc67b" />
 
 - Nombreuses petites modifications du monde pour ajouter en détail
