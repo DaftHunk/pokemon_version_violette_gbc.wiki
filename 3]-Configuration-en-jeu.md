@@ -79,5 +79,5 @@ Vous pouvez y accéder en appuyant sur **Select** dans les options supplémentai
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/000b22fd-14e9-4aa1-b39c-a09526815874" />
 
 - Permet de choisir parmi toutes les musiques du jeu et de les jouer
-- Persiste en jeu tant que vous ne passer pas dans une zone avec une nouvelle musique
+- Persiste en jeu tant que vous ne passez pas dans une zone avec une nouvelle musique
 - Permet, entre autre, de remplacer la musique de la bicyclette
