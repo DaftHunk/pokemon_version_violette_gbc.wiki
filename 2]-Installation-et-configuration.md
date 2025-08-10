@@ -32,6 +32,10 @@ en
 ## Configuration BGB
 **Ajouter l'avance rapide** : Clic droit -> Options -> Joypad -> cochez "configure extra buttons" -> "configure keyboard/game controller" selon que vous jouez au clavier ou à la manette -> "fast forward"
 
+# Messages d'erreur dans le menu principal
+Des tests sont effectués au lancement du jeu pour voir si votre émulateur possède bien toutes les caractéristiques requises pour faire tourner le jeu de manière optimale. 
+Si vous voyez ces messages, vous n'aurez pas nécessairement de problème mais des petits soucis peuvent arriver et je ne pourrai rien y faire malheureusement.
+
 # Cable Link
 Toutes les fonctionnalités de duel et d'échange ont été conservées, il suffit d'être en lan pour échanger et faire des duels entre vous comme à l'époque ! 
 
