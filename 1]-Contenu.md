@@ -90,29 +90,34 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 
 
 # Equilibrage des combats
+## Types
 - Ajout du type Acier et Ténèbres
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
+
+- Efficacité de type de génération 2
+## Capacités
+- Ajout du capadex, sorte de pokedex des capacités à collectionner
+
+<img width="160" height="144" alt="bgb00013" src="https://github.com/user-attachments/assets/be62a418-0689-4a39-8903-f5b2d546a252" />
+<img width="160" height="144" alt="bgb00014" src="https://github.com/user-attachments/assets/e0cf9c19-b40d-43b2-98b9-5db545f6750c" />
 
 - Ajout de quelques attaques de nouvelle génération pour que ces types soient plus intéressants à jouer et que certains types soient plus intéressant (insecte et poison par exemple)
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 224300" src="https://github.com/user-attachments/assets/36fe9e24-f6d6-4809-9e24-492678582356" />
 
 - Refonte des attaques en prenant appui sur les changements de génération 6 et changement du type de certaines d'entre elles 
 - Changement d'effet de certaines attaques pour les nouvelles versions (triplattaque par ex)
-- Efficacité de type de génération 2
 - Changement de quelques CTs pour des plus utiles (ex lance-flamme à la place de cyclone)
 - Changement de la position de diverses CTs pour être plus progressif
 - Rééquilibrage des attaques, types, stats et niveaux : le but n'est pas d'être compétitif mais de rendre les choses plus intéressantes à jouer
 Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing)
-- Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon
-- Tous les dresseurs spéciaux ont maintenant des équipes avec toutes leurs compétences choisies à la main pour qu'ils se battent à armes égales (toujours dans le respect de ce qu'ils peuvent apprendre à leur niveau)
-- Certains dresseurs ont même compris comment fonctionne les CTs !
 - Refonte des compétences de piégeage, elles durent maintenant entre 2 et 3 tours mais font plus de dégâts et sont un peu plus précises
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
 - Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir) (Adapté de PureRGB)
-- Ajout du capadex, sorte de pokedex des capacités à collectionner
-
-<img width="160" height="144" alt="bgb00013" src="https://github.com/user-attachments/assets/be62a418-0689-4a39-8903-f5b2d546a252" />
-<img width="160" height="144" alt="bgb00014" src="https://github.com/user-attachments/assets/e0cf9c19-b40d-43b2-98b9-5db545f6750c" />
+## Dresseurs
+- Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon pour contrer votre type
+- Ils choisiront leurs attaques plus intelligemment
+- Tous les dresseurs spéciaux ont maintenant des équipes avec toutes leurs compétences choisies à la main pour qu'ils se battent à armes égales (toujours dans le respect de ce qu'ils peuvent apprendre à leur niveau)
+- Certains dresseurs ont même compris comment fonctionne les CTs !
 
 # Refonte des Pokémons disponibles
 ## Rencontres sauvages
