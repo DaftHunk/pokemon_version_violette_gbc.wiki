@@ -1,15 +1,16 @@
 # Contenu de Pokémon Version Violette
 ## Changements graphiques
 - 60 fps !!!
+- Mode de palette de couleur avancé, désactivable dans les options avancées
 - Miniature uniques des Pokémons dans les menus
 - Remettre en minuscule les attaques/objets/Pokémons/lieux/noms etc.
 - Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
-- Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne
-- Changement de quelques tiles de l'overworld pour ceux de jaune
+- Changement de quelques tuiles du monde pour ceux de jaune
 - Passage en mode couleur mais en gardant les palettes d'origines pour garder l'aspect nostalgique
 - Changement du sprite de nage
 - Attaque en couleur
 - Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
+- Nombreuses petites modifications du monde pour ajouter en détail
 
 ![bgb00009](https://github.com/user-attachments/assets/42526df1-47c3-4835-857c-7a6eba2a8315)
 ![bgb00016](https://github.com/user-attachments/assets/35384b55-ec02-4bd3-a592-e0ac6be141ce)
