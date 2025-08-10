@@ -12,12 +12,18 @@ Vous pouvez y accéder en appuyant sur **Select** dans les options
 ## Audio
 ## Gamma
 Activez-le si votre jeu ressemble à ça :
-<img width="476" height="430" alt="Capture d’écran 2025-08-10 143924" src="https://github.com/user-attachments/assets/f256ca95-9eb5-461b-977d-59895acb6129" />
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 143924" src="https://github.com/user-attachments/assets/f256ca95-9eb5-461b-977d-59895acb6129" />
+
 Et non à ça :
+
 <img width="160" height="144" alt="bgb00009" src="https://github.com/user-attachments/assets/8e393571-d7a8-4283-a57f-87edcd320bb4" />
+
 /!\ La différence ne se verra qu'en jeu, l'intro ne sera pas modifiée.
 # Options de jouabilité 
-<img width="160" height="144" alt="bgb00018" src="https://github.com/user-attachments/assets/d436c0bc-dd1b-47b0-9edb-c6599289c4aa" />
+
+![Capture d’écran 2025-07-28 234654](https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a)
+
 ## Mode difficile
 - Les dresseurs sont plus difficiles, surtout après la Ligue
 - Les DVs sont plus hauts
