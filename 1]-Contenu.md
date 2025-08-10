@@ -30,7 +30,7 @@
 <img width="160" height="144" alt="bgb00052" src="https://github.com/user-attachments/assets/5a244349-cd54-47aa-8bd7-7a02e49cc67b" />
 
 - Nombreuses petites modifications du monde pour ajouter en détail
-<img width="478" height="431" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
+<img width="160" height="144" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
 
 ## Restauration de contenu coupé
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
