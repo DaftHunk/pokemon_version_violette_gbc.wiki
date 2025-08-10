@@ -110,31 +110,40 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ![bgb00037](https://github.com/user-attachments/assets/12d039d5-e888-4789-99d2-dc31951025cf)
 
 # Refonte des Pokémons disponibles
+## Rencontres sauvages
 - Tous les Pokémons sont disponibles et sont placés de manière cohérente et intéressante
-- Ajout de 10 Pokémons de génération 2 qui font sens dans l'univers
-- Cela fait donc 161 Pokémons à capturer !
+- Ajout de 15 Pokémons de génération 2 qui font sens dans l'univers
+- Cela fait donc 166 Pokémons à capturer !
 - Ajout d'évolution de manière naturelle pour les Pokémons n'évoluant que par échange
 - Refonte de la pêche
 - Refonte du parc safari
-- Refonte des apprentissages de capacités de certains Pokémons (Dracaufeu peut apprendre Vol !)
-- Refonte des stats des Pokémons en prenant appui sur les changements de gen 2
+- Refonte des apprentissages de capacités de certains Pokémons (Dracaufeu peut apprendre Vol !) en prenant comme base la génération 6
+- Refonte des stats des Pokémons en prenant appui sur les changements de génération 2
 - Les cannes sont accessibles beaucoup plus tôt
+## Modification des échanges en jeu
+- Les échanges en jeu utilisent maintenant la musique d'échange entre joueurs
+- Refonte des échanges disponibles pour être beaucoup plus intéressant
+- Restauration d'un échange coupé avant la sortie du jeu
+- Ajout d'un nom de PNJ d'échange (au lieu de "Dres.")
+- Les surnoms de Pokémon échangés sont en minuscule et un d'en eux à été renommé (la VF utilisait la version Japonaise)
   
 ![bgb00038](https://github.com/user-attachments/assets/9773c9d5-fbba-447d-9fc5-08d8c1144ffa)
 ![bgb00039](https://github.com/user-attachments/assets/185625e1-5257-498f-a80c-4241ccd5854d)
 ![bgb00040](https://github.com/user-attachments/assets/71a69528-96cb-468a-8b86-f496a62c23ed)
 
 # Extension de l'histoire
-- Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série)
-- Ajout en jeu des rumeurs les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
-- Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le 
+- Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
+- Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
+- Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
-Bungalow d'Eté (sans le mini-jeu)
 
 - Possibilité de jouer un personnage féminin
+<img width="160" height="144" alt="Fille" src="https://github.com/user-attachments/assets/d473985a-c5a2-426b-a1dd-0053d58593b9" />
+
 - Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
-- Amélioration des donjons des légendaires
-- De nombreux easters eggs
+- Ajout de nombreux easters eggs qui ne sortent pas de l'univers du jeu
+- Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
+- Refonte de la rencontre avec la mère d'Osselait
   
 ![bgb00022](https://github.com/user-attachments/assets/b5c69975-a80c-453f-b42f-e54e7dcb5611)
 ![bgb00023](https://github.com/user-attachments/assets/a2b99045-7617-404a-807b-044af77d1f23)
@@ -146,11 +155,25 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00021](https://github.com/user-attachments/assets/cbd6a6ea-97ff-4707-8036-0876905c6c56)
 
 # Contenu après ligue des quatres
+La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/a380eac0-ec0e-47c4-83c1-98c39b1ce0c5" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 231956" src="https://github.com/user-attachments/assets/3b423ccb-5621-471d-ae81-c0d37223039a" />
+
 - Réaffrontez les maîtres d'arène et la ligue au maximum de leur potentiel !
-- Ajout de 5 nouveaux dresseurs tirés du lore et de l'anime disponible après la ligue
-- Tous les dresseurs seront nivelés à votre niveau
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/957458c9-05b6-4b06-93f0-16bb93cc17bd" />
+
+- Les revanches contre les maîtres d'arène vous octroierons des bonus inédits ! 
+- Retrouvez la trace de Giovanni afin de le battre à nouveau après sa disparition
+<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/d4823573-5da2-48ba-b085-21770fa11681" />
+
+- Ajout de 5 nouveaux dresseurs tirés de l'univers et de l'anime disponible après la ligue
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/95cdf7f5-a944-488d-8b31-fe477bc8fd73" />
+
+- Tous les dresseurs seront automatiquement nivelés à votre niveau
 - Un membre de la team rocket vous vendra les jetons du casino en gros lot
 - Un nouveau vendeur sera disponible au centre commercial de Céladopole
+<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/0315b2af-a58d-4c6d-a1f3-fb512689fbb4" />
+
 - Dans les souterrains deux pnjs générant des combats sont disponibles
 - L'Océane revient avec un tournois organisé dans les cuisines
 - Les dialogues du Bourg Palette changent
