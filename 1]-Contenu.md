@@ -21,6 +21,11 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 205825" src="https://github.com/user-attachments/assets/6bed3127-15e9-4c96-9bbe-1235f1061d0e" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 205920" src="https://github.com/user-attachments/assets/c3a0e75c-b2a4-46c9-9ccf-5bacd1bf2a3c" />
 
+- Changement de la palette de couleur de certains Pokémon pour être plus proche de leurs versions plus récentes et ajout de quelques palettes
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 234545" src="https://github.com/user-attachments/assets/87451bc1-69e2-4e7e-aba3-8b2541362861" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 234505" src="https://github.com/user-attachments/assets/86073ba2-f334-49c7-a56c-bdfef11f55ca" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 234524" src="https://github.com/user-attachments/assets/51ff332e-f791-4500-a01a-80948a4105f0" />
+
 - Changement de quelques tuiles du monde pour ceux de jaune
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
 
@@ -80,18 +85,14 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 - Changement de Pokémon pour certains dresseur pour plus de variété tout en respectant le lore
 - Refonte des prix Pokémon au casino
 - Ajout d'un PNJ au Diner de Céladopole qui donnera un boost de gain d'exp aux Pokémons bas niveau
-  
-![bgb00029](https://github.com/user-attachments/assets/3c5d47fe-3249-42e9-bf22-fc7c6b3ac11f)
-![bgb00033](https://github.com/user-attachments/assets/b2e51347-ad30-4ab7-b91c-73a5a7d5c3e9)
-![bgb00034](https://github.com/user-attachments/assets/3869a00c-5413-4405-b1c6-6b961b14fb13)
-![bgb00035](https://github.com/user-attachments/assets/bf615c6a-fb56-4ef5-b165-917a714fe6d5)
-
 
 # Equilibrage des combats
 - Ajout du type Acier et Ténèbres
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
+
 - Ajout de quelques attaques de nouvelle génération pour que ces types soient plus intéressants à jouer et que certains types soient plus intéressant (insecte et poison par exemple)
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 224300" src="https://github.com/user-attachments/assets/36fe9e24-f6d6-4809-9e24-492678582356" />
+
 - Refonte des attaques en prenant appui sur les changements de génération 6 et changement du type de certaines d'entre elles 
 - Changement d'effet de certaines attaques pour les nouvelles versions (triplattaque par ex)
 - Efficacité de type de génération 2
