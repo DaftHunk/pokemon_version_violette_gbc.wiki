@@ -77,7 +77,67 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 <img width="160" height="144" alt="bgb00023" src="https://github.com/user-attachments/assets/83727386-a4f9-4a60-b708-9f8f1d4dda42" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/7847338b-2b63-4e3e-bb5a-81f679cba2fa" />
 
+# Extension de l'histoire
+## Ajouts tiré de l'univers autour du jeu
+- Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
+- Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
+
+- Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
+<img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
+
+- Ajout de nombreux easters eggs qui ne sortent pas de l'univers du jeu
+- Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
+- Refonte de la rencontre avec la mère d'Osselait
+- Refonte du Dojo Karaté avec un combat de Maître unique pour mieux refléter le fait que ce soit l'ancienne arène de Safrania
+<img width="160" height="144" alt="koichi" src="https://github.com/user-attachments/assets/599b3707-98d8-4c07-9d73-d1634d1f0981" />
+
+- Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir ! (Crédit Color engine PureRGB) 
+
+## Ajouts tiré des nouvelles génération
+- Possibilité de jouer un personnage féminin
+<img width="160" height="144" alt="Fille" src="https://github.com/user-attachments/assets/d473985a-c5a2-426b-a1dd-0053d58593b9" />
+
+- Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
+## Refonte de la Route Victoire
+- C'est maintenant une zone de défi assez corsé qui nécessitera de bien se préparer avant de tenter de la traverser ! 
+- Ajouts et modification des dresseurs présents pour qu'ils représentent chacun le meilleur de leur catégorie
+- Changement de leur placement pour qu'ils ne soient plus esquivables
+- Quand vous sortez de la grotte (KO, tp ou autre), ils sont de nouveau activés, vous devez donc passer la zone d'une traite !
+- J'ai désactivé la remise à zéro des puzzles en contrepartie pour ne pas avoir à les refaire
+- Refonte des Routes 22 et 23 pour les rendre plus intéressants et cohérents visuellement
+- Quelques changements de la position des objets cachés pour les rendre un peu plus évidents 
+
+# Contenu après ligue des quatres
+La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/a380eac0-ec0e-47c4-83c1-98c39b1ce0c5" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 231956" src="https://github.com/user-attachments/assets/3b423ccb-5621-471d-ae81-c0d37223039a" />
+
+- Réaffrontez les maîtres d'arène et la ligue au maximum de leur potentiel !
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/957458c9-05b6-4b06-93f0-16bb93cc17bd" />
+
+- Les revanches contre les maîtres d'arène vous octroierons des bonus inédits ! 
+- Retrouvez la trace de Giovanni afin de le battre à nouveau après sa disparition
+<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/d4823573-5da2-48ba-b085-21770fa11681" />
+
+- Ajout de 5 nouveaux dresseurs tirés de l'univers et de l'anime disponible après la ligue
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/95cdf7f5-a944-488d-8b31-fe477bc8fd73" />
+
+- Tous les dresseurs seront automatiquement nivelés à votre niveau
+- Un membre de la team rocket vous vendra les jetons du casino en gros lot
+- Un nouveau vendeur sera disponible au centre commercial de Céladopole
+<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/0315b2af-a58d-4c6d-a1f3-fb512689fbb4" />
+
+- Dans les souterrains deux pnjs générant des combats sont disponibles
+- L'Océane revient avec un tournois organisé dans les cuisines
+- Les dialogues du Bourg Palette changent
+
 # Refonte de la progression
+## Dresseurs
+- Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon pour contrer votre type
+- Ils choisiront leurs attaques plus intelligemment
+- Tous les dresseurs spéciaux ont maintenant des équipes avec toutes leurs compétences choisies à la main pour qu'ils se battent à armes égales (toujours dans le respect de ce qu'ils peuvent apprendre à leur niveau)
+- Certains dresseurs ont même compris comment fonctionne les CTs !
 - Maîtres d'arène plus forts
 - Tous les dresseurs peuvent être affronté à loisir
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 235355" src="https://github.com/user-attachments/assets/6058ede2-a16c-485b-8f77-0d35f3980b7c" />
@@ -85,16 +145,6 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 - Nivellement dynamique des arènes 4,5 et 6 pour pouvoir les faires dans l'ordre qu'on veut 
 - Refonte des niveaux des dresseurs pour une progression plus fluide 
 - Changement de Pokémon pour certains dresseur pour plus de variété tout en respectant le lore
-- Refonte des prix Pokémon au casino
-<img width="160" height="144" alt="bgb00029" src="https://github.com/user-attachments/assets/a5b84fea-99b1-4958-aa4b-3147e70b98a4" />
-
-
-# Equilibrage des combats
-## Types
-- Ajout du type Acier et Ténèbres
-<img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
-
-- Efficacité de type de génération 2
 ## Capacités
 - Ajout du capadex, sorte de pokedex des capacités à collectionner
 
@@ -113,11 +163,11 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Refonte des compétences de piégeage, elles durent maintenant entre 2 et 3 tours mais font plus de dégâts et sont un peu plus précises
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
 - Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir) (Adapté de PureRGB)
-## Dresseurs
-- Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon pour contrer votre type
-- Ils choisiront leurs attaques plus intelligemment
-- Tous les dresseurs spéciaux ont maintenant des équipes avec toutes leurs compétences choisies à la main pour qu'ils se battent à armes égales (toujours dans le respect de ce qu'ils peuvent apprendre à leur niveau)
-- Certains dresseurs ont même compris comment fonctionne les CTs !
+## Types
+- Ajout du type Acier et Ténèbres
+<img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
+
+- Efficacité de type de génération 2
 
 # Refonte des Pokémons disponibles
 ## Rencontres sauvages
@@ -175,61 +225,6 @@ En échange, ils perdent leurs attaques Glace et obtiennent des attaques Insecte
 - **Ptéra** devient Roche/Dragon
 Quand on regarde ce qu'est un Dragon pour GameFreak, on ne peut s'empêcher de penser, pourquoi pas Ptéra ? 
 Le fait qu'il soit dans l'équipe de Peter semble le confirmer. 
-
-# Extension de l'histoire
-## Ajouts tiré de l'univers autour du jeu
-- Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
-- Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
-
-- Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
-<img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
-
-- Ajout de nombreux easters eggs qui ne sortent pas de l'univers du jeu
-- Ajout de nombreuses petites quêtes s'appuyant sur les dialogues existant
-- Refonte de la rencontre avec la mère d'Osselait
-- Refonte du Dojo Karaté avec un combat de Maître unique pour mieux refléter le fait que ce soit l'ancienne arène de Safrania
-<img width="160" height="144" alt="koichi" src="https://github.com/user-attachments/assets/599b3707-98d8-4c07-9d73-d1634d1f0981" />
-
-- Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir ! (Crédit Color engine PureRGB) 
-
-## Ajouts tiré des nouvelles génération
-- Possibilité de jouer un personnage féminin
-<img width="160" height="144" alt="Fille" src="https://github.com/user-attachments/assets/d473985a-c5a2-426b-a1dd-0053d58593b9" />
-
-- Ajout d'un PNJ pour réapprendre une ancienne capacité et pour en oublier une (CS comprise !)
-## Refonte de la Route Victoire
-- C'est maintenant une zone de défi assez corsé qui nécessitera de bien se préparer avant de tenter de la traverser ! 
-- Ajouts et modification des dresseurs présents pour qu'ils représentent chacun le meilleur de leur catégorie
-- Changement de leur placement pour qu'ils ne soient plus esquivables
-- Quand vous sortez de la grotte (KO, tp ou autre), ils sont de nouveau activés, vous devez donc passer la zone d'une traite !
-- J'ai désactivé la remise à zéro des puzzles en contrepartie pour ne pas avoir à les refaire
-- Refonte des Routes 22 et 23 pour les rendre plus intéressants et cohérents visuellement
-- Quelques changements de la position des objets cachés pour les rendre un peu plus évidents 
-
-# Contenu après ligue des quatres
-La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/a380eac0-ec0e-47c4-83c1-98c39b1ce0c5" />
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 231956" src="https://github.com/user-attachments/assets/3b423ccb-5621-471d-ae81-c0d37223039a" />
-
-- Réaffrontez les maîtres d'arène et la ligue au maximum de leur potentiel !
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/957458c9-05b6-4b06-93f0-16bb93cc17bd" />
-
-- Les revanches contre les maîtres d'arène vous octroierons des bonus inédits ! 
-- Retrouvez la trace de Giovanni afin de le battre à nouveau après sa disparition
-<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/d4823573-5da2-48ba-b085-21770fa11681" />
-
-- Ajout de 5 nouveaux dresseurs tirés de l'univers et de l'anime disponible après la ligue
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/95cdf7f5-a944-488d-8b31-fe477bc8fd73" />
-
-- Tous les dresseurs seront automatiquement nivelés à votre niveau
-- Un membre de la team rocket vous vendra les jetons du casino en gros lot
-- Un nouveau vendeur sera disponible au centre commercial de Céladopole
-<img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/0315b2af-a58d-4c6d-a1f3-fb512689fbb4" />
-
-- Dans les souterrains deux pnjs générant des combats sont disponibles
-- L'Océane revient avec un tournois organisé dans les cuisines
-- Les dialogues du Bourg Palette changent
 
 # Interface améliorée
 ## HUD
@@ -310,6 +305,9 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 <img width="160" height="144" alt="bgb00028" src="https://github.com/user-attachments/assets/f49b14d3-2bc3-4d04-9736-44f28bd3e955" />
 
 - Toutes les CTs et les pierres d'évolutions sont disponibles à l'achat
+- Refonte des prix Pokémon au casino
+<img width="160" height="144" alt="bgb00029" src="https://github.com/user-attachments/assets/a5b84fea-99b1-4958-aa4b-3147e70b98a4" />
+
 ## Divers
 - La plupart des bugs et crash corrigés
 - Les CS peuvents être apprises dans un 5ème emplacement temporaire (mais ne sera du coup pas dispo en combat)
