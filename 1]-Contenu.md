@@ -80,11 +80,14 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 # Refonte de la progression
 - Maîtres d'arène plus forts
 - Tous les dresseurs peuvent être affronté à loisir
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 235355" src="https://github.com/user-attachments/assets/6058ede2-a16c-485b-8f77-0d35f3980b7c" />
+
 - Nivellement dynamique des arènes 4,5 et 6 pour pouvoir les faires dans l'ordre qu'on veut 
 - Refonte des niveaux des dresseurs pour une progression plus fluide 
 - Changement de Pokémon pour certains dresseur pour plus de variété tout en respectant le lore
 - Refonte des prix Pokémon au casino
-- Ajout d'un PNJ au Diner de Céladopole qui donnera un boost de gain d'exp aux Pokémons bas niveau
+<img width="160" height="144" alt="bgb00029" src="https://github.com/user-attachments/assets/a5b84fea-99b1-4958-aa4b-3147e70b98a4" />
+
 
 # Equilibrage des combats
 - Ajout du type Acier et Ténèbres
@@ -97,6 +100,7 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 - Changement d'effet de certaines attaques pour les nouvelles versions (triplattaque par ex)
 - Efficacité de type de génération 2
 - Changement de quelques CTs pour des plus utiles (ex lance-flamme à la place de cyclone)
+- Changement de la position de diverses CTs pour être plus progressif
 - Rééquilibrage des attaques, types, stats et niveaux : le but n'est pas d'être compétitif mais de rendre les choses plus intéressantes à jouer
 Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing)
 - Amélioration de l'IA des dresseurs, ils peuvent, entre autre, changer de Pokémon
@@ -116,6 +120,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Ajout de 15 Pokémons de génération 2 qui font sens dans l'univers
 - Cela fait donc 166 Pokémons à capturer !
 - Ajout d'évolution de manière naturelle pour les Pokémons n'évoluant que par échange
+- Les manières de les évoluer sont expliqués par certains PNJs, n'oubliez pas de parler à tous le monde !
 - Refonte des apprentissages de capacités de certains Pokémons (Dracaufeu peut apprendre Vol !) en prenant comme base la génération 6
 - Refonte des stats des Pokémons en prenant appui sur les changements de génération 2
 ## Refonte du parc safari
@@ -132,6 +137,37 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Restauration d'un échange coupé avant la sortie du jeu
 - Ajout d'un nom de PNJ d'échange (au lieu de "Dres.")
 - Les surnoms de Pokémon échangés sont en minuscule et un d'en eux à été renommé (la VF utilisait la version Japonaise)
+## Pokédex Version Améthyste
+Changement de type de certains Pokémon basé sur la réflexion du nouveau Pokédex Améthyste. Même si ces changements font parties, à la base, d'une réflexion plus globale, ils apportent un peu de variété sans dénaturer l'esprit original et vont sûrement donner plus d'intérêts à des Pokémons sous-utilisés. Ils apprennent des nouvelles attaques et CT/CS quand c’est cohérent.
+- **Roucool**, **Roucoups**, **Roucarnage**, **Piafabec** et **Rapasdepic** deviennent Vol
+Je n'ai jamais compris pourquoi GameFreak a toujours été réticent à faire des Pokémon Vol uniquement, 
+ce changement met en avant le fait que Doduo et Dodrio sont maintenant les seuls Normal/Vol, 
+ce qui visuellement leurs correspond bien.
+- **Canarticho** devient Combat/Vol
+Il m'a toujours semblé plus "agressif" qu'un type Normal et sa version de Paldea semble le confirmer.
+Il a aussi reçu les stats de son évolution de Paldea pour le rendre plus viable.
+- **Parasect** devient Insecte/Spectre
+Pour aller vers le lore où le champignon a entièrement pris le contrôle de son hôte maintenant décédé.
+- **Arbok** devient Poison/Ténèbres
+Intimidant, menaçant, lanceur d'acide et meilleurs ami de la Team Rocket, ce type lui va parfaitement et étoffe un peu les types des Rockets.
+- **Hypnomade** devient Psy/Ténèbres
+Quoi de plus méchant qu'un Pokémon qui attire les enfants dans les bois
+- **Fantominus**, **Spectrum** et **Ectoplasma** deviennent Spectre uniquement
+Ayant toujours cru que c'était déjà le cas, j'ai été choqué quand j'ai appris qu'ils avaient ce double type bizarre depuis toujours
+- **Akwakwak** devient Eau/Psy
+Fait la transition avec Psykokwak qui ne maîtrise pas ses pouvoirs et qui se révèlent avec son évolution
+- **Otaria** et **Lamantine** deviennent Glace
+Permet d'avoir un pure glace en génération 1 et lui donne donc un intérêt nouveau
+- **Léviator** devient Eau/Dragon
+Pourquoi ce n'est pas déjà le cas ? 
+En compensation, Magicarpe n'évolue qu'au niveau 30, faites le plein de Super Bonbons ;) 
+- **Kabuto** et **Kabutops** deviennent Roche/Insecte
+S'ils vivaient dans l'eau initialement, ils sont maintenant sur terre. 
+Ça les différencie aussi avec **Amonita**/**Amonistar** en termes de type.
+En échange, ils perdent leurs attaques Glace et obtiennent des attaques Insecte, plus en accord avec leurs stats. 
+- **Ptéra** devient Roche/Dragon
+Quand on regarde ce qu'est un Dragon pour GameFreak, on ne peut s'empêcher de penser, pourquoi pas Ptéra ? 
+Le fait qu'il soit dans l'équipe de Peter semble le confirmer. 
 
 # Extension de l'histoire
 ## Ajouts tiré de l'univers autour du jeu
@@ -187,50 +223,60 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 - Les dialogues du Bourg Palette changent
 
 # Interface améliorée
-- Le pokédex affiche maintenant les capacités apprises par niveau par Pokémon !
-- La carte est maintenant stockée dedans
+## HUD
 - Ajout d'icône attrapé/genre en combat
 - Ajout d'une barre d'expérience en combat
+- Vous pouvez fuir les combats de dresseurs (compte comme un hors-jeu)
+- Ajout de nouveaux messages pour les dégâts x4 "C'est hyper efficace!" ou 1/4 "C'est vraiment pas très efficace..."
+## Sac
 - Ajout d'un système de description des objets et des attaques des CTs
 - Affichage du nom de la capacités dans le nom de la CT
-- Refonte et correction de la fonction **zone** du Pokédex
-- Possibilité de consulter les DV (ancêtre des IVs) en maintenant **START** en appuyant sur **stat** dans le menu
-- Faites de même avec **SELECT** pour consulter l'exp de stat (ancêtre des EVs)
-- Si vous consultez les stats en combat, elles afficheront les stats actuelles selon les bonus et malus du combat
-- Vous pouvez fuir les combats de dresseurs (compte comme un hors-jeu)
-- Un deuxième sac est disponible, appuyez sur **start** pour passer de l'un à l'autre
 - Maintenez **SELECT** puis **START** pour trier vos objets
+- Un deuxième sac est disponible, appuyez sur **start** pour passer de l'un à l'autre
+## Boîte PC
 - Ajout d'une indication de l'espace de la boîte restante
+- Léo vous donnera accès à un Bipeur pour changer de boîte PC à distance
+- Notification quand la boite du PC est pleine
+## Pokédex 
+- Le pokédex affiche maintenant les capacités apprises par niveau par Pokémon !
+- La carte est maintenant stockée dedans
+- Refonte et correction de la fonction **zone** du Pokédex
+- Appuyez sur **SELECT** en choisissant un Pokémon du Pokédex pour voir sa version Shiny
+## Modification du menu des stats
+- Si vous consultez les stats en combat, elles afficheront les stats actuelles selon les bonus et malus du combat
+- Tous les écrans de stats sont maintenant accessibles dans le PC et en combat
+- Ajout d'un écran pour consulter les IV (Ils sont sur 15 dans cette génération)
+- Ajout d'un écran pour consulter les EV et conversion de leur valeur pour correspondre à leur équivalent moderne (63 max par stat)
+- Vous pouvez maintenant passer d'un Pokémon à l'autre avec les touches Haut/Bas
+- Vous pouvez quitter directement le menu avec B
+## Divers
 - Extension du nombre de caractères utilisables et ajout de certains manquant comme le "Ç"
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/8c3e6efc-536c-43e2-b5e2-5c199628c516" />
 
-- Ajout du nom du lieu dans le menu sauvegarder et continuer (Crédit Engezerstorung)
+- Ajout du nom du lieu dans le menu sauvegarder et continuer
 - Après la ligue, affiche à combien de revanches vous en êtes
-
 
 # Qualité de vie 
 - La plupart des bugs et crash corrigés
-- Achat par 10 ou max
-- Accès plus simple au centre Pokémon de Parmanie
-- Refonte des objets disponibles en magasin, il est maintenant très intéressant de voir ce qu'ils proposent car ils sont tous différents
-- Toutes les CTs et les pierres d'évolutions sont disponibles à l'achat
-- Les tuiles qui vous font tourner sont plus rapides
-- Ajout d'un mode défi Nuzlock (les Pokémons qui tombent à 0 meurent et vous ne pouvez capturer que le premier Pokémon que vous croisez dans chaque zone) 
 - Les CS peuvents être apprises dans un 5ème emplacement temporaire (mais ne sera du coup pas dispo en combat)
-- Notification quand la boite du PC est pleine
 - Le Cherch-objet a complètement été refait et corrigé
-- Bill vous donnera accès à un changement de boîte PC à distance
 - Ajout de nouvelles fonctionnalités génétiques au labo de Cramois'Île
-- Appuyez sur **B** pour sprinter, fonctionne à pied, à vélo et sur l'eau !
-- Action rapide : appuyez sur **SELECT** pour utiliser les CS automatiquement selon le contexte
-- Appuyez sur **SELECT** en maintenant **A** pour utiliser rapidement le vélo ou votre meilleure canne
-- Appuyez sur **SELECT** en choisissant un Pokémon du Pokédex pour voir sa version Shiny
 - L'alarme de point de vie bas ne se joue maintenant que 3 fois
 - La pension donne maintenant de l'exp en fonction du nombre de badges
 - Ajout de divers effets sonores là où le jeu de base n'en avait pas
+## Raccourcis
+- Action rapide : appuyez sur **SELECT** pour utiliser les CS automatiquement selon le contexte
+- Appuyez sur **SELECT** en maintenant **A** pour utiliser rapidement le vélo ou votre meilleure canne
+## Déplacement 
 - Il est maintenant possible de traverser les points de passage à vélo
-- Ajout de nouveaux messages pour les dégâts x4 "C'est hyper efficace!" ou 1/4 "C'est vraiment pas très efficace..."
 - Légère diminution du taux de rencontre du Mont Sélénite et de la Grotte
+- Appuyez sur **B** pour sprinter, fonctionne à pied, à vélo et sur l'eau !
+- Accès plus simple au centre Pokémon de Parmanie
+- Les tuiles qui vous font tourner sont plus rapides
+## Magasins
+- Achat par 10 ou max
+- Refonte des objets disponibles en magasin, il est maintenant très intéressant de voir ce qu'ils proposent car ils sont tous différents
+- Toutes les CTs et les pierres d'évolutions sont disponibles à l'achat
 
 # Nouveaux modes de jeu 
 
