@@ -48,7 +48,7 @@ Et non à ça :
 
 ## Mode difficile
 - Les dresseurs sont plus difficiles, surtout après la Ligue
-- Les DVs sont plus hauts
+- Les IVs sont plus hauts
 - Les bonus des badges sont désactivés contre les dresseurs
 - La règle des coups critiques devient celle de Pokémon Stadium 
 - L'IA est un peu plus intelligente
@@ -56,11 +56,17 @@ Et non à ça :
 - Les objets X sont 2 fois plus efficace
 - Les Stats Exp des ennemis sont toujours au maximum de leur niveau en mode difficile
 - Vous ne pouvez plus changer de Pokémon quand votre adversaire remplace son Pokémon KO en mode difficile
+## Nuzlocke
+Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémentaires au joueur.
+- Un Pokémon qui se retrouve K.O. est considéré comme mort, et ne peut plus être utilisé (il sera Gelé et bloqué à 1pv pour toujours)
+- Vous ne pouvez capturer que le premier Pokémon sauvage que vous croisez dans chaque zone entière (le symbole **PK** apparaitra au dessus de ses PV)
+- Le mode ne commencera que lorsque vous aurez accès à vos premières Pokéballs
+- Il est obligatoire de renommer ses Pokémons afin de former des liens émotionnels plus forts avec eux
 ## Aléatoiriseurs
-- 3 modes aléatoires (adapté de Shin), permettent de rendre l'aventure complètement inédite
+- 3 modes aléatoires, permettent de rendre l'aventure complètement inédite
 - Chaque nouvelle partie à sa propre liste de Pokémon générés aléatoirement
 - Activable à n'importe quel moment dans le menu (il est conseillé de s'y tenir cependant)
-- Mode Dresseurs aléatoires : rend les équipes des dresseurs lambda aléatoires mais garde à peu près la même rareté
-- Mode Pokémon aléatoires - tiers : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
-- Mode Pokémon aléatoires - chaos : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
+- **Mode Dresseurs aléatoires** : rend les équipes des dresseurs lambda aléatoires mais garde à peu près la même rareté
+- **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
+- **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
 
