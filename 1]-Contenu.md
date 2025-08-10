@@ -1,12 +1,22 @@
 # Contenu de Pokémon Version Violette
+<img width="160" height="144" alt="bgb00009" src="https://github.com/user-attachments/assets/0e76c2c4-dba0-45eb-b3dc-ea08e291b07e" />
+
 ## Changements graphiques
 - 60 fps !!!
-- Mode de palette de couleur avancé, désactivable dans les options avancées
-- Miniature uniques des Pokémons dans les menus
-- Remettre en minuscule les attaques/objets/Pokémons/lieux/noms etc.
-- Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
-- Changement de quelques tuiles du monde pour ceux de jaune
 - Passage en mode couleur mais en gardant les palettes d'origines pour garder l'aspect nostalgique
+<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/5f234ef2-4c8d-4fee-96cc-73553f36cb1d" />
+- Mode de palette de couleur avancé, désactivable dans les options avancées
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220541" src="https://github.com/user-attachments/assets/9f863a6b-c3fb-405f-b8a2-6292c392f242" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220923" src="https://github.com/user-attachments/assets/2395ef82-c7dc-4e35-8a78-1e5b288f4064" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-08 220902" src="https://github.com/user-attachments/assets/25e9ddf8-a592-4e8a-b845-f3d2343ddb85" />
+- Miniature uniques des Pokémons dans les menus
+<img width="160" height="144" alt="bgb00016" src="https://github.com/user-attachments/assets/c4e0703b-a9eb-4650-bb0b-20f606e19932" />
+- Remettre en minuscule les attaques/objets/Pokémons/lieux/noms etc.
+<img width="160" height="144" alt="bgb00011" src="https://github.com/user-attachments/assets/b3499427-0439-4d6f-a6f0-1708c4e548c1" />
+- Changement des sprites avec un mix de toutes les versions de gen 1 selon ceux qui me plaisent le plus
+<img width="160" height="144" alt="bgb00012" src="https://github.com/user-attachments/assets/8c082b44-ab31-4fa3-82ff-00eb62236688" />
+- Changement de quelques tuiles du monde pour ceux de jaune
+
 - Changement du sprite de nage
 - Attaque en couleur
 - Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
@@ -19,6 +29,13 @@
 ![bgb00031](https://github.com/user-attachments/assets/f808f509-3233-460f-a631-6eb7e0a3f6c3)
 ![bgb00052](https://github.com/user-attachments/assets/e82c0dba-7bbe-4819-a623-ac42c049679d)
 
+## Restauration de contenu coupé
+- Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace
+- Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
+- Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne (c'est ce qui explique que certains sprites de dos sont si moches)
+<img width="160" height="144" alt="bgb00019" src="https://github.com/user-attachments/assets/58ee14ce-28f7-4268-9017-e9632a9c6064" />
+<img width="160" height="144" alt="bgb00020" src="https://github.com/user-attachments/assets/c46bfecf-0dd4-4cb3-b836-3f2cd62f7d13" />
+- 
 
 ## Refonte de la progression
 - Maîtres d'arène plus forts
