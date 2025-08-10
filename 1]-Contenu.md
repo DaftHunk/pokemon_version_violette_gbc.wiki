@@ -212,3 +212,19 @@ Bungalow d'Eté (sans le mini-jeu)
 ![bgb00010](https://github.com/user-attachments/assets/0261ecc5-e7af-40ac-ad38-6e731343117c)
 ![bgb00020](https://github.com/user-attachments/assets/798a0468-60f0-4f25-974f-1e5fa34c9bc4)
 ![bgb00026](https://github.com/user-attachments/assets/807fe063-9941-41fc-a56b-0f57142ca702)
+
+# Nouveaux modes de jeu 
+## Nouvelle partie +
+- Apparait après la ligue
+- Recommence une nouvelle partie de 0
+- Garde une partie de vos données : Pokédex, Capadex, Temps jeu et Célébrités
+- Cela permet notamment de ne pas avoir à recompléter le Pokédex et le Capadex de 0
+- Les récompenses des revanches des maîtres d'arène sont disponibles dès le début 
+- Pas de changement de gameplay mais libre à vous d'activer le mode Difficile ou le mode Nuzzlock qui sont compatibles
+
+## Mode difficile
+https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#mode-difficile
+## Défi Nuzlocke
+https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#nuzlocke
+## Aléatoiriseurs
+https://github.com/DaftHunk/pokemon_version_violette/wiki/3%5D-Configuration-en-jeu#al%C3%A9atoiriseurs
