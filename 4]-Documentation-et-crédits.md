@@ -22,5 +22,6 @@ https://github.com/DaftHunk/pokemon_version_violette
 - [pureRGB](https://github.com/Vortyne/pureRGB) pour ses magnifiques tuiles de la centrale, du volcan, certains backsprites améliorés, le pc portable et le capadex !
 - [pokered-gbc-plus-fr](https://github.com/Engezerstorung/pokered-gbc-plus-fr) pour ses fantastiques sprites de pokémons dans le monde
 - [tournepivoine](https://github.com/tournepivoine/shinpokered-fr) pour sa traduction qui m'a beaucoup fait gagner de temps
+- [Red++](https://github.com/JustRegularLuna/rpp-backup/) pour les sprites de Pokéball, Pokédex et Carte
 - Nurse Joy Battle Sprite - ZuperZACH
 - Officer Jenny Battle Sprite - Karlos
