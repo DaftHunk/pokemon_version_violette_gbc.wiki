@@ -24,13 +24,16 @@ en
 # Emulation
 ## Emulateurs conseillés
 - **PC** : [BGB (win64)](https://bgb.bircd.org/downloads.html) est le meilleurs d'entre tous, mGBA marche bien aussi
-- **Android** : RetroArch : core Gambatte
+- **Android** : [GBC.emu](https://github.com/Rakashazi/emu-ex-plus-alpha/releases/download/Pre-release/GbcEmu.zip) excellent et gratuit
 - **iOS** : Delta emulator 
 - **PSP** : RetroArch 1.10.0 (Cette version spécifiquement !) : core Gambatte
 ## Emulateurs déconseillés
 - Goomba, Visual Boy Advance, and VBA-M
 ## Configuration BGB
 **Ajouter l'avance rapide** : Clic droit -> Options -> Joypad -> cochez "configure extra buttons" -> "configure keyboard/game controller" selon que vous jouez au clavier ou à la manette -> "fast forward"
+## Configuration GBC.emu
+- Dans **Options** -> **Video**, désactivez "Image Interpolation" et activez "Saturated GBG Colors"
+- En jeu, activez les Gamma dans les options supplémentaires
 
 # Messages d'erreur dans le menu principal
 Des tests sont effectués au lancement du jeu pour voir si votre émulateur possède bien toutes les caractéristiques requises pour faire tourner le jeu de manière optimale. 
