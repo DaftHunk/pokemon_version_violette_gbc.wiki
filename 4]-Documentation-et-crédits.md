@@ -4,15 +4,18 @@ https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTC
 - Les sources 
 https://github.com/DaftHunk/pokemon_version_violette
 
-# Cheats
-- **Désactiver les rencontres** : 01033CD1
-- **Traverser les murs** : 010138CD
-- **Argent infini** : 00995FD3
-- **PV infini** : 01FF16D0
-- **Remplacer les Pokémons sauvages** : 00XXD8CF (Remplacer XX pour l'[id $XX du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
-- **Remplacer le premier object du sac et l'avoir à l'infini** : 00XX22D3 (Remplacer XX pour l'[id $XX de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
+# Triches
+/!\ A utiliser à vos risques et périls, je ne garantis pas que vous n'allez pas casser votre jeu en les utilisant, faites toujours une sauvegarde de côté en cas de soucis !
+N'utilisez **JAMAIS** d'autres code que ceux-ci, la mémoire n'est pas la même que dans le jeu de base donc les codes du jeu original vont casser votre jeu, même si ce n'est pas visible de suite !
+- **01033CD1** : Désactiver les rencontres**
+- **010138CD** : Traverser les murs
+- **00995FD3** : Argent infini
+- **01FF16D0** : PV infini
+- **00XXD8CF** : Remplacer les Pokémons sauvages (Remplacer XX pour l'[id $XX du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
+- **00XX22D3** : Remplacer le premier object du sac et l'avoir à l'infini (Remplacer XX pour l'[id $XX de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
+- **0180C4CF** : Forcer la prochaine rencontre en Shiny (Attention !!! A désactiver une fois le Shiny apparu, sinon risque de causer des soucis !)
 
-# Credits et remerciements 
+# Credits et remerciements
 - A huge thanks for the whole romhack community, open source rules and should be a norm !
 - Ce projet est open-source, vous pouvez vous servir du contenu de ce projet comme bon vous semble, n'oubliez pas de créditer les auteurs originaux ;)
 - [Pokémon Bleu Abysse](https://www.romstation.fr/games/gb/pokemon-bleu-abysse-r88400/) pour m'avoir donné envie de faire ma propre romhack
@@ -23,5 +26,7 @@ https://github.com/DaftHunk/pokemon_version_violette
 - [pokered-gbc-plus-fr](https://github.com/Engezerstorung/pokered-gbc-plus-fr) pour ses fantastiques sprites de pokémons dans le monde
 - [tournepivoine](https://github.com/tournepivoine/shinpokered-fr) pour sa traduction qui m'a beaucoup fait gagner de temps
 - [Red++](https://github.com/JustRegularLuna/rpp-backup/) pour les sprites de Pokéball, Pokédex et Carte
+- [Polished Crystal](https://github.com/Rangi42/polishedcrystal) pour certains sprites de génération 2
+- Alolan Marowak - Dave.K
 - Nurse Joy Battle Sprite - ZuperZACH
 - Officer Jenny Battle Sprite - Karlos
