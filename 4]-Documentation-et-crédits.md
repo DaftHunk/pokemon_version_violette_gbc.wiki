@@ -6,7 +6,7 @@ https://github.com/DaftHunk/pokemon_version_violette
 
 # Triches
 /!\ A utiliser à vos risques et périls, je ne garantis pas que vous n'allez pas casser votre jeu en les utilisant, faites toujours une sauvegarde de côté en cas de soucis !
-N'utilisez **JAMAIS** d'autres code que ceux-ci, la mémoire n'est pas la même que dans le jeu de base donc les codes du jeu original vont casser votre jeu, même si ce n'est pas visible de suite !
+N'utilisez **JAMAIS** d'autres code que ceux-ci, la mémoire n'est pas la même que dans le jeu de base donc **les codes du jeu original vont casser votre jeu**, même si ce n'est pas visible de suite !
 - **01033CD1** : Désactiver les rencontres**
 - **010138CD** : Traverser les murs
 - **00995FD3** : Argent infini
