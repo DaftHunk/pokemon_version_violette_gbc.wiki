@@ -200,10 +200,11 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
 - Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir)
 ## Types
-- Ajout du type Acier et Ténèbres
+- Ajout du type **Acier** et **Ténèbres**
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
 
 - Efficacité de type de génération 2
+- **Dragon** est maintenant **Physique** et **Spectre** **Spécial**
 
 # Refonte des Pokémons disponibles
 ## Rencontres sauvages
