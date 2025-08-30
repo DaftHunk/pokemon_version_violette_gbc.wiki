@@ -12,7 +12,7 @@ N'utilisez **JAMAIS** d'autres code que ceux-ci, la mémoire n'est pas la même 
 - **00995FD3** : Argent infini
 - **01FF16D0** : PV infini
 - **00XXD8CF** : Remplacer les Pokémons sauvages (Remplacer XX pour l'[id $XX du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
-- **01XX7DCF** : Remplacer le premier object du magasin (Remplacer XX pour l'[id $XX de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
+- **01XX7DCF** : Remplacer le premier objet du magasin (Remplacer XX pour l'[id $XX de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
 - **0180C4CF** : Forcer la prochaine rencontre en Shiny (Attention !!! A désactiver une fois le Shiny apparu, sinon risque de causer des soucis !)
 
 # Crédits et remerciements
