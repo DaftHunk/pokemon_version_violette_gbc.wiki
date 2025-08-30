@@ -28,6 +28,7 @@ N'utilisez **JAMAIS** d'autres code que ceux-ci, la mémoire n'est pas la même 
 - [tournepivoine](https://github.com/tournepivoine/shinpokered-fr) pour sa traduction qui m'a beaucoup fait gagner de temps
 - [Red++](https://github.com/JustRegularLuna/rpp-backup/) pour les sprites de Pokéball, Pokédex et Carte
 - [Polished Crystal](https://github.com/Rangi42/polishedcrystal) pour certains sprites de génération 2
+- [The Cryptodex](https://lostpokedex.weebly.com/) et [Pokémon Red and Blue/Unseen Graphics](https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/Unseen_Graphics) pour leur magnifique travail de préservation des contenus coupés
 - Alolan Marowak - Dave.K
 - Nurse Joy Battle Sprite - ZuperZACH
 - Officer Jenny Battle Sprite - Karlos
