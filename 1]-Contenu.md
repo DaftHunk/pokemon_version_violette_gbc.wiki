@@ -68,9 +68,8 @@ Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public 
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213517" src="https://github.com/user-attachments/assets/a90b1821-9a8e-42cc-aa21-920279218bba" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213400" src="https://github.com/user-attachments/assets/53051a05-abbc-405b-ba7b-427753165f25" />
 
-- Refonte des portes avec jumelles en restaurant les tuiles qu'elles devaient utiliser, elles sont maintenant beaucoup plus différenciables que leur équivalent sans étage.
+- Refonte des portes avec jumelles en restaurant les tuiles qu'elles devaient utiliser, elles sont maintenant beaucoup plus différenciables que leur équivalent sans étage. Modications de la cohérence de certains extérieurs de porte (certaines trop grandes ou avec un étage accessible etc)
 <img width="160" height="144" alt="Capture d’écran 2025-08-19 120500" src="https://github.com/user-attachments/assets/b706f7e9-fad5-4165-84c1-474a19727915" />
-cations de la cohérence de certains extérieurs de porte (certaines trop grandes ou avec un étage accessible etc)
 <img width="160" height="144" alt="Capture d’écran 2025-08-19 120430" src="https://github.com/user-attachments/assets/e3e6e1c9-488b-414d-9742-4004a797c1af" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-19 120319" src="https://github.com/user-attachments/assets/2eddeffe-15df-44b2-afc6-f20e3ea52df0" />
 
