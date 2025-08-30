@@ -5,9 +5,11 @@
 - Passage en mode couleur mais en gardant les palettes d'origines pour garder l'aspect nostalgique
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/5f234ef2-4c8d-4fee-96cc-73553f36cb1d" />
 
+
 - Mode de palette de couleur avancé, désactivable dans les options avancées
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220541" src="https://github.com/user-attachments/assets/9f863a6b-c3fb-405f-b8a2-6292c392f242" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220923" src="https://github.com/user-attachments/assets/2395ef82-c7dc-4e35-8a78-1e5b288f4064" />
+
 
 - Miniature uniques pour chaque Pokémons dans les menus
 <img width="160" height="144" alt="bgb00016" src="https://github.com/user-attachments/assets/c4e0703b-a9eb-4650-bb0b-20f606e19932" />
