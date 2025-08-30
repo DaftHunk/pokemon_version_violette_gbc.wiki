@@ -38,7 +38,7 @@
 - Shiny animés (utilisant une animation du jeu de base jamais utilisée) et visibles (1/8192, règles d'apparition de la 2ème génération)
 
 Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
-![Shiny](https://github.com/user-attachments/assets/25c6f28a-bad1-453e-8f32-165b974c56f6)
+<img width="160" height="144" src="https://github.com/user-attachments/assets/25c6f28a-bad1-453e-8f32-165b974c56f6" />
 
 - Nombreuses petites modifications du monde pour ajouter en détail
 <img width="160" height="144" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
