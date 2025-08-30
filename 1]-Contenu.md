@@ -277,6 +277,10 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 ## HUD
 - Ajout d'icône attrapé/genre en combat
 - Ajout d'une barre d'expérience en combat
+- Ajout d'infos supplémentaires sur les attaques en combat (Dégâts, Précision)
+<img width="160" height="144" alt="Capture d’écran 2025-08-20 155253" src="https://github.com/user-attachments/assets/55b651cf-55a6-4730-8d24-45083aa0cad4" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-20 155219" src="https://github.com/user-attachments/assets/5e31213d-56d4-44e4-a01e-7c6c235e393d" />
+
 - Vous pouvez fuir les combats de dresseurs (compte comme un hors-jeu)
 <img width="160" height="144" alt="bgb00020" src="https://github.com/user-attachments/assets/ce6be1c9-8fc9-443d-bfa5-dc9c25669c26" />
 
