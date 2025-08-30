@@ -338,7 +338,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 - Légère diminution du taux de rencontre du Mont Sélénite et de la Grotte
 - Appuyez sur **B** pour sprinter, fonctionne à pied, à vélo et sur l'eau !
 - Accès plus simple au centre Pokémon de Parmanie
-<img width="160" height="144" alt="bgb00026" src="https://github.com/user-attachments/assets/2f2fbaf4-c387-41cf-b3c0-b121c62db5df" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 124212" src="https://github.com/user-attachments/assets/89cde00e-d21f-4111-b73b-6d32a0dadd45" />
 
 - Les tuiles qui vous font tourner sont plus rapides
 ## Magasins
