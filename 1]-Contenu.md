@@ -33,7 +33,10 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234651" src="https://github.com/user-attachments/assets/b1d7927e-dd3a-4210-b39e-6b1bc1712f26" />
 
 - Attaque en couleur, colorisé par type. Permet en un coup d'œil de savoir de quel type est une attaque 
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 223830" src="https://github.com/user-attachments/assets/537d6c96-04d5-4366-9398-b4617d56c0e9" />
+<img width="160" height="144" alt="Fighting_Move" src="https://github.com/user-attachments/assets/537d6c96-04d5-4366-9398-b4617d56c0e9" />
+<img width="160" height="144" alt="Elec_Move" src="https://github.com/user-attachments/assets/c2227173-643b-4806-87a6-fc4c8b0bb6c2" />
+<img width="160" height="144" alt="Dragon_Move" src="https://github.com/user-attachments/assets/c864c3cc-f273-4b85-9069-306b5f6e1770" />
+
 
 - Shiny animés (utilisant une animation du jeu de base jamais utilisée) et visibles (1/8192, règles d'apparition de la 2ème génération).
 Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
