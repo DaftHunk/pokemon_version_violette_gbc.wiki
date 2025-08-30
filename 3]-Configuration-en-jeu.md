@@ -47,7 +47,27 @@ Et non à ça :
 
 # Options de jouabilité 
 
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
+
+## Niveau maximum
+Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système optionnel bloquant le gain d'exp si vous n'avez pas le badges correspondant.
+Système lié au nombre de badge et pas à des badges spécifiques pour continuer à pouvoir les faire dans l'ordre choisi, voici les paliers :
+- **0 Badge** :  niveau 15 max
+- **1 Badge** :  niveau 20 max
+- **2 Badges** : niveau 25 max
+- **3 Badges** : niveau 35 max
+- **4 Badges** : niveau 45 max
+- **5 Badges** : niveau 50 max
+- **6 Badges** : niveau 55 max
+- **7 Badges** : niveau 60 max
+- **8 Badges** : niveau 65 max
+- **Ligue battue** : niveau 100 max
+
+Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur.
+Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
 
 ## Mode difficile
 - Les dresseurs sont plus difficiles, surtout après la Ligue
