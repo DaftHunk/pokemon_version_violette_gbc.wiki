@@ -51,6 +51,7 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 # Restauration de contenu coupé
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
 
+## Graphique
 - Changement des sprites de dos qui n'avait jamais été mis à jour dans le jeu original malgré des designs qui avaient changé entre la version Japonaise et Européenne (c'est ce qui explique que certains sprites de dos sont si moches)
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 235019" src="https://github.com/user-attachments/assets/70e519bf-5361-4ceb-ba3d-e950aa394946" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 235042" src="https://github.com/user-attachments/assets/746241af-e3c9-4c13-a755-fb6c4ec880fb" />
@@ -62,6 +63,12 @@ Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public 
 - Restauration et utilisation de tuiles coupée avant la sortie du jeu
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213517" src="https://github.com/user-attachments/assets/a90b1821-9a8e-42cc-aa21-920279218bba" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213400" src="https://github.com/user-attachments/assets/53051a05-abbc-405b-ba7b-427753165f25" />
+
+- Refonte des portes avec jumelles en restaurant les tuiles qu'elles devaient utiliser, elles sont maintenant beaucoup plus différenciables que leur équivalent sans étage.
+<img width="160" height="144" alt="Capture d’écran 2025-08-19 120500" src="https://github.com/user-attachments/assets/b706f7e9-fad5-4165-84c1-474a19727915" />
+cations de la cohérence de certains extérieurs de porte (certaines trop grandes ou avec un étage accessible etc)
+<img width="160" height="144" alt="Capture d’écran 2025-08-19 120430" src="https://github.com/user-attachments/assets/e3e6e1c9-488b-414d-9742-4004a797c1af" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-19 120319" src="https://github.com/user-attachments/assets/2eddeffe-15df-44b2-afc6-f20e3ea52df0" />
 
 - Refonte des emplacements des Légendaires comme ils étaient prévu initialement (comme le Volcan de Cramois'Ile qui devait contenir Sulfura) 
 Chaque légendaire a maintenant son propre donjon visuellement unique, utilise la musique de combat d'arène et ont chacun une petite animation en début de combat 
@@ -76,6 +83,26 @@ Chaque légendaire a maintenant son propre donjon visuellement unique, utilise l
 - Ajout de dresseurs présent dans le code mais jamais utilisé comme le Prof Chen ou les Soldats
 <img width="160" height="144" alt="bgb00023" src="https://github.com/user-attachments/assets/83727386-a4f9-4a60-b708-9f8f1d4dda42" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/7847338b-2b63-4e3e-bb5a-81f679cba2fa" />
+
+## Musique
+Toutes les musiques ajoutées sont officielles et ont été restaurées pour l'occasion.
+Elles ont été intégrées en jeu et dans le Baladeur.
+## Musiques de Pokémon Jaune
+- Ajout de la musique de Jessie et James, utilisé lors des rencontres
+- Ajout de la musique du mini-jeu Pikachu Surfeur, utilisé dans le Bungalow d'été
+- Ajout d'une version modifiée pour remplacer celle du Safari (qui utilisait la musique de l'évolution et d'échange)
+- Ajout de la musique de l'intro, seulement dans le lecteur de musique
+## Musiques présente dans les fichiers du jeu
+- Ajout de la musique d'échange présente dans les fichiers du jeu mais inutilisée, elle a pour particularité d'être en deux parties chacune se jouant sur l'une des Gameboy pour former une musique synchronisée lors de l'échange
+- Lors des échanges PNJ les deux parties jouent en même temps
+- Ajout de la musique de Giovanni présente dans les fichiers du jeu mais inutilisée, utilisé dans son arène et dans l'après ligue
+## Musiques de la bêta
+- Ajout de 4 musiques complètement inédites venant de la bêta ! (Crédit PureRGB)
+- **Digletts Cave** : musique supposé être utilisé pour la Cave Taupiqueur mais jamais utilisé, sûrement jugé hors sujet. Par contre, pour le Volcan, elle trouve toute sa place
+- **Rest Pallet** : petite musique qui aurait dû être jouée lors du repos à la maison, c'est maintenant le cas
+- **Route 3 Early** : musique assez proche de celle la route 3 mais beaucoup plus entrainante, utilisée sur la route 22 et dans le passage avant la route 23 (avant la route Victoire)
+- **Battle Victory Guide** : musique de victoire après combat, utilisé pour les 4 dresseurs spéciaux
+<img width="160" height="144" alt="Capture d’écran 2025-08-29 223833" src="https://github.com/user-attachments/assets/8880f874-5316-49d5-9f62-599adf913979" />
 
 # Extension de l'histoire
 ## Ajouts tiré de l'univers autour du jeu
