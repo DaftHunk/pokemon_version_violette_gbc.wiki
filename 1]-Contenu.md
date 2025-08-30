@@ -35,9 +35,10 @@
 - Attaque en couleur, colorisé par type. Permet en un coup d'œil de savoir de quel type est une attaque 
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223830" src="https://github.com/user-attachments/assets/537d6c96-04d5-4366-9398-b4617d56c0e9" />
 
-- Shiny animés et visibles (1/8192, règles d'apparition de la 2ème génération)
+- Shiny animés (utilisant une animation du jeu de base jamais utilisée) et visibles (1/8192, règles d'apparition de la 2ème génération)
+
 Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
-<img width="160" height="144" alt="bgb00052" src="https://github.com/user-attachments/assets/5a244349-cd54-47aa-8bd7-7a02e49cc67b" />
+![Shiny](https://github.com/user-attachments/assets/25c6f28a-bad1-453e-8f32-165b974c56f6)
 
 - Nombreuses petites modifications du monde pour ajouter en détail
 <img width="160" height="144" alt="bgb00031" src="https://github.com/user-attachments/assets/919846bd-be7c-460a-99c6-db93af83449c" />
