@@ -289,7 +289,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 - Ajout d'une indication de l'espace de la boîte restante
 <img width="160" height="144" alt="bgb00043" src="https://github.com/user-attachments/assets/5fdb5eab-8099-488c-8968-d6a377870fa3" />
 
-- Léo vous donnera accès à un Bipeur pour changer de boîte PC à distance
+- Léo vous donnera accès à un **Bipeur** pour changer de boîte PC à distance
 <img width="160" height="144" alt="bgb00044" src="https://github.com/user-attachments/assets/0f3dcd73-cdad-4ff4-bfb4-877b18eca334" />
 
 - Notification quand la boite du PC est pleine
@@ -342,7 +342,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 
 - Les tuiles qui vous font tourner sont plus rapides
 ## Magasins
-- Achat par 10 ou max
+- Achat par 10 (bouton **DROIT**) ou max (bouton **BAS**)
 - Refonte des objets disponibles en magasin, il est maintenant très intéressant de voir ce qu'ils proposent car ils sont tous différents
 <img width="160" height="144" alt="bgb00028" src="https://github.com/user-attachments/assets/f49b14d3-2bc3-4d04-9736-44f28bd3e955" />
 
