@@ -388,6 +388,7 @@ Système lié au nombre de badge et pas à des badges spécifiques pour continue
 
 Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur.
 Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
