@@ -100,7 +100,7 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 - Lors des échanges PNJ les deux parties jouent en même temps
 - Ajout de la musique de Giovanni présente dans les fichiers du jeu mais inutilisée, utilisé dans son arène et dans l'après ligue
 ## Musiques de la bêta
-- Ajout de 4 musiques complètement inédites venant de la bêta ! (Crédit PureRGB)
+- Ajout de 4 musiques complètement inédites venant de la bêta !
 - **Digletts Cave** : musique supposé être utilisé pour la Cave Taupiqueur mais jamais utilisé, sûrement jugé hors sujet. Par contre, pour le Volcan, elle trouve toute sa place
 - **Rest Pallet** : petite musique qui aurait dû être jouée lors du repos à la maison, c'est maintenant le cas
 - **Route 3 Early** : musique assez proche de celle la route 3 mais beaucoup plus entrainante, utilisée sur la route 22 et dans le passage avant la route 23 (avant la route Victoire)
@@ -122,7 +122,7 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 - Refonte du Dojo Karaté avec un combat de Maître unique pour mieux refléter le fait que ce soit l'ancienne arène de Safrania
 <img width="160" height="144" alt="koichi" src="https://github.com/user-attachments/assets/599b3707-98d8-4c07-9d73-d1634d1f0981" />
 
-- Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir ! (Crédit Color engine PureRGB) 
+- Refonte des événements des jumelles avec de nouvelles choses très intéressantes à voir !
 
 ## Ajouts tiré des nouvelles génération
 - Possibilité de jouer un personnage féminin
@@ -193,7 +193,7 @@ La première victoire contre la ligue n'est qu'une étape de nombreux défis res
 Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sheet](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing)
 - Refonte des compétences de piégeage, elles durent maintenant entre 2 et 3 tours mais font plus de dégâts et sont un peu plus précises
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
-- Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir) (Adapté de PureRGB)
+- Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir)
 ## Types
 - Ajout du type Acier et Ténèbres
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
@@ -371,6 +371,26 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/fc649c2a-a436-4910-b92c-837d7502c814" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/049bd955-0946-4384-9990-8c9d0b6a880c" />
+
+## Niveau maximum
+Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système optionnel bloquant le gain d'exp si vous n'avez pas le badges correspondant.
+Système lié au nombre de badge et pas à des badges spécifiques pour continuer à pouvoir les faire dans l'ordre choisi, voici les paliers :
+- **0 Badge** :  niveau 15 max
+- **1 Badge** :  niveau 20 max
+- **2 Badges** : niveau 25 max
+- **3 Badges** : niveau 35 max
+- **4 Badges** : niveau 45 max
+- **5 Badges** : niveau 50 max
+- **6 Badges** : niveau 55 max
+- **7 Badges** : niveau 60 max
+- **8 Badges** : niveau 65 max
+- **Ligue battue** : niveau 100 max
+
+Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur.
+Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
 
 ## Mode difficile
 - S'active et se désactive à tout moment dans les options supplémentaires
