@@ -51,6 +51,9 @@ Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouver
 <img width="160" height="144" alt="bgb00027" src="https://github.com/user-attachments/assets/b49ca87e-6dcf-45ec-95b3-44ced311bd60" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213316" src="https://github.com/user-attachments/assets/20949709-3bec-468b-a9ce-1095cfaa64b9" />
 
+- Changement du Sprite du Pokédex et de la Carte dans le monde et les Pokéball dans le monde contenant des Pokémons ont maintenant une apparence de Pokéball pour être distinguées
+<img width="160" height="144" alt="Capture d’écran 2025-08-24 212446" src="https://github.com/user-attachments/assets/8e6b7338-51f9-47b4-8671-261bf3ce55c6" />
+
 # Restauration de contenu coupé
 Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public occidental ou qui ont été coupé par manque de temps ou d'espace. Certains contenus viennent même de la démo du Space World 97 qui était les prémices de ce qu'allait être Or et Argent, c'est donc du contenu officiel mais jamais utilisé auparavant !
 
