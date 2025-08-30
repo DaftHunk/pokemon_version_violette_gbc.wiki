@@ -98,7 +98,7 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 ## Musiques présente dans les fichiers du jeu
 - Ajout de la musique d'échange présente dans les fichiers du jeu mais inutilisée, elle a pour particularité d'être en deux parties chacune se jouant sur l'une des Gameboy pour former une musique synchronisée lors de l'échange
 - Lors des échanges PNJ les deux parties jouent en même temps
-- Ajout de la musique de Giovanni présente dans les fichiers du jeu mais inutilisée, utilisé dans son arène et dans l'après ligue
+- Ajout de la musique de Giovanni présente dans les fichiers du jeu mais inutilisée, utilisé dans son arène et dans l'après Ligue
 ## Musiques de la bêta
 - Ajout de 4 musiques complètement inédites venant de la bêta !
 - **Digletts Cave** : musique supposé être utilisé pour la Cave Taupiqueur mais jamais utilisé, sûrement jugé hors sujet. Par contre, pour le Volcan, elle trouve toute sa place
@@ -111,7 +111,7 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 ## Ajouts tiré de l'univers autour du jeu
 - Ajout de pleins de petits contenus de l'univers du jeu (notamment de la série et le manga)
 - Ajout en jeu des rumeurs de récrée les plus connues de l'époque autour du jeu, vous pourrez faire un câlin avec le vous de l'époque
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 204403" src="https://github.com/user-attachments/assets/07fc69c9-62b7-4126-a8d8-fbcf0fe8f8f8" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 124544" src="https://github.com/user-attachments/assets/a79256ea-4ebd-4a9b-8653-153c58efa7d9" />
 
 - Ajout de certains contenu de jaune comme Jessie et James, l'infirmière Joëlle ou le Bungalow d'Eté (sans le mini-jeu)
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 231314" src="https://github.com/user-attachments/assets/33226ebb-297d-496e-9a8f-8926b379dd5f" />
@@ -138,20 +138,20 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 - Refonte des Routes 22 et 23 pour les rendre plus intéressants et cohérents visuellement
 - Quelques changements de la position des objets cachés pour les rendre un peu plus évidents 
 
-# Contenu après ligue des quatres
-La première victoire contre la ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
+# Contenu après Conseil des 4
+La première victoire contre la Ligue n'est qu'une étape de nombreux défis restent à surmonter pour devenir maître Pokémon !
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/a380eac0-ec0e-47c4-83c1-98c39b1ce0c5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 231956" src="https://github.com/user-attachments/assets/3b423ccb-5621-471d-ae81-c0d37223039a" />
 
-- Réaffrontez les maîtres d'arène et la ligue au maximum de leur potentiel !
+- Réaffrontez les maîtres d'arène et la Ligue au maximum de leur potentiel !
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 230716" src="https://github.com/user-attachments/assets/957458c9-05b6-4b06-93f0-16bb93cc17bd" />
 
 - Les revanches contre les maîtres d'arène vous octroierons des bonus inédits ! 
 - Retrouvez la trace de Giovanni afin de le battre à nouveau après sa disparition
 <img width="160" height="144" alt="bgb00030" src="https://github.com/user-attachments/assets/d4823573-5da2-48ba-b085-21770fa11681" />
 
-- Ajout de 5 nouveaux dresseurs tirés de l'univers et de l'anime disponible après la ligue
+- Ajout de 5 nouveaux dresseurs tirés de l'univers et de l'anime disponible après la Ligue
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 223709" src="https://github.com/user-attachments/assets/95cdf7f5-a944-488d-8b31-fe477bc8fd73" />
 
 - Tous les dresseurs seront automatiquement nivelés à votre niveau
@@ -212,7 +212,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 ## Refonte du parc safari
 - Moins aléatoire et frustrant
 - Plus de Pokémon disponibles
-- Ajout d'un événement spécial après la ligue
+- Ajout d'un événement spécial après la Ligue
 ## Refonte de la pêche
 - Diverse zones de pêche avec accès progressif selon la qualité des cannes
 - Les cannes sont accessibles beaucoup plus tôt
@@ -324,7 +324,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/8c3e6efc-536c-43e2-b5e2-5c199628c516" />
 
 - Ajout du nom du lieu dans le menu sauvegarder et continuer
-- Après la ligue, affiche à combien de revanches vous en êtes
+- Après la Ligue, affiche à combien de revanches vous en êtes
 <img width="160" height="144" alt="Capture d’écran 2025-08-08 220730" src="https://github.com/user-attachments/assets/d7ab70b8-793f-4594-be6c-57fdbcf7b531" />
 
 # Qualité de vie 
@@ -362,7 +362,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 # Nouveaux modes de jeu optionnels
 
 ## Nouvelle partie +
-- Apparait après la ligue
+- Apparait après la Ligue
 - Recommence une nouvelle partie de 0
 - Garde une partie de vos données : Pokédex, Capadex, Temps jeu et Célébrités
 - Cela permet notamment de ne pas avoir à recompléter le Pokédex et le Capadex de 0
