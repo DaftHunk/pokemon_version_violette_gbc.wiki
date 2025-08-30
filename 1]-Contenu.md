@@ -37,7 +37,6 @@
 <img width="160" height="144" alt="Elec_Move" src="https://github.com/user-attachments/assets/c2227173-643b-4806-87a6-fc4c8b0bb6c2" />
 <img width="160" height="144" alt="Dragon_Move" src="https://github.com/user-attachments/assets/c864c3cc-f273-4b85-9069-306b5f6e1770" />
 
-
 - Shiny animés (utilisant une animation du jeu de base jamais utilisée) et visibles (1/8192, règles d'apparition de la 2ème génération).
 Il existe une façon de faire baisser cette chance à 1/256, gardez l'œil ouvert !
 
