@@ -419,4 +419,4 @@ Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémenta
 - **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
 - **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
 
-<img width="160" height="144" alt="Capture d’écran 2025-08-10 153000" src="https://github.com/user-attachments/assets/3ca615d3-f181-4695-9ccc-ff2699ee610a" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 123946" src="https://github.com/user-attachments/assets/5aed0c1f-8d34-4a8b-938b-8d06aea037b1" />
