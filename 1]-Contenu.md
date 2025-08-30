@@ -359,7 +359,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 - La pension donne maintenant de l'exp en fonction du nombre de badges
 - Ajout de divers effets sonores là où le jeu de base n'en avait pas
 
-# Nouveaux modes de jeu 
+# Nouveaux modes de jeu optionnels
 
 ## Nouvelle partie +
 - Apparait après la ligue
