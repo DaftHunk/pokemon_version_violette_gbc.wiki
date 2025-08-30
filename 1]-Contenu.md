@@ -69,9 +69,12 @@ Cette rom restaure de nombreux contenus qui n'ont soit jamais atteint le public 
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 213400" src="https://github.com/user-attachments/assets/53051a05-abbc-405b-ba7b-427753165f25" />
 
 - Refonte des portes avec jumelles en restaurant les tuiles qu'elles devaient utiliser, elles sont maintenant beaucoup plus différenciables que leur équivalent sans étage. Modications de la cohérence de certains extérieurs de porte (certaines trop grandes ou avec un étage accessible etc)
-<img width="160" height="144" alt="Capture d’écran 2025-08-19 120500" src="https://github.com/user-attachments/assets/b706f7e9-fad5-4165-84c1-474a19727915" />
-<img width="160" height="144" alt="Capture d’écran 2025-08-19 120430" src="https://github.com/user-attachments/assets/e3e6e1c9-488b-414d-9742-4004a797c1af" />
-<img width="160" height="144" alt="Capture d’écran 2025-08-19 120319" src="https://github.com/user-attachments/assets/2eddeffe-15df-44b2-afc6-f20e3ea52df0" />
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 142708" src="https://github.com/user-attachments/assets/9229e2d2-98a1-4813-93e4-a7cc2f62529f" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 142428" src="https://github.com/user-attachments/assets/408e457e-bf8f-4ef8-ba06-e426111e8391" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 142815" src="https://github.com/user-attachments/assets/745332db-3856-41ae-97c2-30179dab4f03" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-30 142739" src="https://github.com/user-attachments/assets/e862af4d-0539-4162-a69d-9d9bb7b0e66b" />
+
 
 - Refonte des emplacements des Légendaires comme ils étaient prévu initialement (comme le Volcan de Cramois'Ile qui devait contenir Sulfura) 
 Chaque légendaire a maintenant son propre donjon visuellement unique, utilise la musique de combat d'arène et ont chacun une petite animation en début de combat 
