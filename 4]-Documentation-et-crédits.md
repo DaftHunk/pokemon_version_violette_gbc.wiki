@@ -1,7 +1,9 @@
 # Documentation
 - Documentation complète (Attention aux spoils !)
+
 https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing
 - Les sources 
+
 https://github.com/DaftHunk/pokemon_version_violette
 
 # Triches
