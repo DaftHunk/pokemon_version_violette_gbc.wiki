@@ -79,7 +79,7 @@ The following folks for bugfix collaboration and playtesting
 
 The shinpokered repository was branched from pret/pokered at [merge pull request #185 committed on Jul 2, 2018](https://github.com/pret/pokered/tree/c8599831992c91e521cf1d467ccae3d9498e42ef)
 
-#Legal Mumbo Jumbo
+# Legal Mumbo Jumbo
 Shin (真) Pokémon is an unofficial, non-commercial community patch made by fans and is unaffiliated with Nintendo/Creatures Inc./GAME FREAK inc.
 © 2025 Pokémon. © 1995–2025 Nintendo/Creatures Inc./GAME FREAK inc.
 Pokémon, Pokémon character names, and Game Boy are trademarks of Nintendo.
