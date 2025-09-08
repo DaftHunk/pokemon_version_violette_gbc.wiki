@@ -23,7 +23,7 @@ Permet de choisir le type de sortie audio.
 ## FPS
 Permet de passer entre 60 et 30 fps.
 ## Texte inst.
-Permet de rendre le texte instantané.
+Permet de rendre le texte instantané (Saute parfois les effets sonores).
 ## Gamma
 Permet de corriger les couleurs qui sont beaucoup trop saturée sur les écrans LCD.
 Certains émulateurs le corrigent automatiquement (Comme BGB) mais beaucoup ne le gèrent pas ou ne le rendent disponible qu'en version payante (Pizza Boy par exemple).
