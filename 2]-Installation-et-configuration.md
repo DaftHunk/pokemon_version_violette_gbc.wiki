@@ -27,7 +27,7 @@ en
 - **Android** : [GBC.emu](https://github.com/Rakashazi/emu-ex-plus-alpha/releases/download/Pre-release/GbcEmu.zip) excellent et gratuit
 - **iOS** : Delta emulator 
 - **PSP** : RetroArch 1.10.0 (Cette version spécifiquement !) : core Gambatte
-- **R36S** : il faut changer de coeur GBA pour pouvoir sauvegarder
+- **R36S** : il faut changer de coeur GBA (paramètres RetroArch) pour pouvoir sauvegarder
 ## Emulateurs déconseillés
 - Goomba, Visual Boy Advance, and VBA-M
 ## Configuration BGB
