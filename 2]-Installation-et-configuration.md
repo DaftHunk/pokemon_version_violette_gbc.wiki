@@ -25,7 +25,7 @@ en
 ## Emulateurs conseillés
 - **PC** : [BGB (win64)](https://bgb.bircd.org/downloads.html) est le meilleurs d'entre tous, mGBA marche bien aussi
 - **Android** : [GBC.emu](https://github.com/Rakashazi/emu-ex-plus-alpha/releases/download/Pre-release/GbcEmu.zip) excellent et gratuit
-- **iOS** : Delta emulator 
+- **iOS** : [Delta emulator](https://apps.apple.com/us/app/delta-game-emulator/id1048524688) 
 - **PSP** : [MasterBoy](https://www.gamebrew.org/wiki/MasterBoy_PSP) mais avec quelques soucis ou [RetroArch 1.10.0](https://buildbot.libretro.com/stable/1.10.0/playstation/psp/RetroArch.7z) (Cette version spécifiquement !) : core Gambatte mais ne gère pas le fast forward
 - **R36S** : il faut changer de coeur GBA (paramètres RetroArch) pour pouvoir sauvegarder
 ## Emulateurs déconseillés
