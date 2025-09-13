@@ -13,7 +13,7 @@ N'utilisez **JAMAIS** d'autres codes que ceux-ci, la mémoire n'est pas la même
 - **010138CD** : Traverser les murs
 - **00995FD3** : Argent infini
 - **01FF16D0** : PV infini
-- **00xxD8CF** : Remplacer les Pokémons sauvages (Remplacer xx pour l'[id $xx du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
+- **01xxD8CF** : Remplacer les Pokémons sauvages (Remplacer xx pour l'[id $xx du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
 - **01xx7DCF** : Remplacer le premier objet du magasin (Remplacer xx pour l'[id $xx de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
 - **01xx22D3** : Remplacer le premier objet du sac (Remplacer xx pour l'[id $xx de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
 - **016323D3** : Rendre le premier objet du sac infini
