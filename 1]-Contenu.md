@@ -480,41 +480,25 @@ Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu
 - **Ligue battue** : niveau 100 max
 
 Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
-
-Précisions :
-- Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur
-- Capturer ou échanger un Pokémon ayant un niveau plus élevé que le palier actuel le rend désobéissant
-- Les maîtres d'arène vous préviendrons de votre palier actuel lorsqu'ils sont battus et en leur reparlant à n'importe quel moment
-- La maison des badges à Azuria permet de consulter tous les paliers et voir celui en cours
+Plus d'info : [Niveau maximum](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#niveau-maximum)
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
 
 ## Mode difficile
-- S'active et se désactive à tout moment dans les options supplémentaires
-- Les dresseurs sont plus difficiles, surtout après la Ligue
-- Les IVs des ennemis sont plus hauts
-- Les bonus des badges sont désactivés contre les dresseurs
-- L'IA est un peu plus intelligente
-- Il est impossible d'utiliser rappel en combat
-- Les objets X sont 2 fois plus efficace
-- Les Stats Exp des ennemis sont toujours au maximum de leur niveau en mode difficile
-- Vous ne pouvez plus changer de Pokémon quand votre adversaire remplace son Pokémon KO en mode difficile
+Rend le jeu plus difficile via de nombreuses modifications.
+S'active et se désactive à tout moment dans les options supplémentaires. 
+Plus d'info : [Mode difficile](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#mode-difficile)
+
 ## Défi Nuzlocke
 Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémentaires au joueur.
-- S'active et se désactive à tout moment dans les options supplémentaires
-- Un Pokémon qui se retrouve K.O. est considéré comme mort, et ne peut plus être utilisé (il sera Gelé et bloqué à 1pv pour toujours)
-- Vous ne pouvez capturer que le premier Pokémon sauvage que vous croisez dans chaque zone entière (le symbole **PK** apparaitra au dessus de ses PV)
-- Le mode ne commencera que lorsque vous aurez accès à vos premières Pokéballs
-- Il est obligatoire de renommer ses Pokémons afin de former des liens émotionnels plus forts avec eux
-- Les assistants ne demandent que 10 Pokémons à capturer
+S'active et se désactive à tout moment dans les options supplémentaires.
+Plus d'info : [Nuzlocke](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#nuzlocke)
+
 ## Aléatoiriseurs
-- S'active et se désactive à tout moment dans les options supplémentaires (il est conseillé de s'y tenir cependant)
-- 3 modes aléatoires, permettent de rendre l'aventure complètement inédite
-- Chaque nouvelle partie à sa propre liste de Pokémon générés aléatoirement
-- **Mode Dresseurs aléatoires** : rend les équipes des dresseurs lambda aléatoires mais garde à peu près la même rareté
-- **Mode Pokémon aléatoires - tiers** : rend les rencontres Pokémon aléatoires mais garde à peu près la même rareté (hors rencontres statiques)
-- **Mode Pokémon aléatoires - chaos** : rend les rencontres Pokémon complètement aléatoires (hors rencontres statiques)
+S'active et se désactive à tout moment dans les options supplémentaires (il est conseillé de s'y tenir cependant).
+3 modes aléatoires, permettent de rendre l'aventure complètement inédite.
+Plus d'info : [Aléatoiriseurs](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#al%C3%A9atoiriseurs)
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-30 123946" src="https://github.com/user-attachments/assets/5aed0c1f-8d34-4a8b-938b-8d06aea037b1" />
