@@ -25,6 +25,8 @@
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234545" src="https://github.com/user-attachments/assets/87451bc1-69e2-4e7e-aba3-8b2541362861" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234505" src="https://github.com/user-attachments/assets/86073ba2-f334-49c7-a56c-bdfef11f55ca" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-10 234524" src="https://github.com/user-attachments/assets/51ff332e-f791-4500-a01a-80948a4105f0" />
+<img width="160" height="144" alt="New_Sprites" src="https://github.com/user-attachments/assets/e778bdce-7af5-408e-a9d6-35083b165357" />
+
 
 - Changement de quelques tuiles du monde pour celles de jaune
 <img width="160" height="144" alt="Capture d’écran 2025-08-30 111029" src="https://github.com/user-attachments/assets/baa7498f-290a-4525-9ec9-69d5785c2a5c" />
@@ -181,6 +183,70 @@ La première victoire contre la Ligue n'est qu'une étape de nombreux défis res
 - Nivellement dynamique des arènes 4,5 et 6 pour pouvoir les faires dans l'ordre qu'on veut 
 - Refonte des niveaux des dresseurs pour une progression plus fluide 
 - Changement de Pokémon pour certains dresseur pour plus de variété tout en respectant le lore
+
+## Niveau maximum
+Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système bloquant le gain d'exp si vous n'avez pas le nombre badges correspondant :
+- **0 Badge** :  niveau 15 max
+- **1 Badge** :  niveau 20 max
+- **2 Badges** : niveau 25 max
+- **3 Badges** : niveau 35 max
+- **4 Badges** : niveau 45 max
+- **5 Badges** : niveau 50 max
+- **6 Badges** : niveau 55 max
+- **7 Badges** : niveau 60 max
+- **8 Badges** : niveau 65 max
+- **Ligue battue** : niveau 100 max
+
+Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+
+Précisions :
+- Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur
+- Capturer ou échanger un Pokémon ayant un niveau plus élevé que le palier actuel le rend désobéissant
+- Les maîtres d'arène vous préviendrons de votre palier actuel lorsqu'ils sont battus et en leur reparlant à n'importe quel moment
+- La maison des badges à Azuria permet de consulter tous les paliers et voir celui en cours
+
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
+<img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
+
+## Refonte de l'Obéissance
+Dans le cas où le Niveau Max est désactivé, seul reste le système de désobéissance du jeu de base.
+Comme dans le jeu de base, il ne concerne que les Pokémons échangés.
+Cependant, il a été modifié pour avoir une progression plus fluide et correspondre aux paliers du Niveau Max :
+- **0 Badge** :  niveau 15 max
+- **1 Badge** :  niveau 20 max
+- **2 Badges** : niveau 25 max
+- **3 Badges** : niveau 35 max
+- **4 Badges** : niveau 45 max
+- **5 Badges** : niveau 50 max
+- **6 Badges** : niveau 55 max
+- **7 Badges** : niveau 60 max
+- **8 Badges** : niveau 100 max
+
+Ces paliers sont consultables dans la maison des Badges et sont rappelés par les maîtres d'arènes.
+
+## Refonte des bonus de Badges
+L'idée ici est d'avoir les bonus de statistiques plus tard dans le jeu et de faire en sorte que chaque Badge rapporte quelque chose (débloque CS puis augmente les stats) 
+- **Badge Roche** :	
+Flash utilisable hors combat.
+- **Badge Cascade** : 
+Coupe utilisable hors combat.
+- **Badge Foudre** : 
+Vol utilisable hors combat.
+- **Badge Prisme** : 
+Force utilisable hors combat.
+- **Badge Âme**	: 
+Surf utilisable hors combat. 
+Augmente la Vitesse des Pokémon.
+- **Badge Marais** :
+Augmente le Spéciale des Pokémon.
+- **Badge Volcan** :
+Augmente la Défense des Pokémon.
+- **Badge Terre** :
+Augmente l'Attaque des Pokémon.
+
+Tous les dialogues et la maison des Badges ont été modifiés en conséquence.
+
 ## Capacités
 - Ajout du capadex, sorte de pokedex des capacités à collectionner
 
@@ -199,6 +265,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Refonte des compétences de piégeage, elles durent maintenant entre 2 et 3 tours mais font plus de dégâts et sont un peu plus précises
 - Le sommeil est maintenant plus proche des générations suivantes et seul un Pokémon à la fois peut l'être
 - Brûlure a maintenant sa propre animation (dû à une limitation du jeu, elle s'affiche en noir)
+- La mécanique de critique suit maintenant les règles de la génération VII et n'est plus liée à la vitesse comme dans le jeu de base
 ## Types
 - Ajout du type **Acier** et **Ténèbres**
 <img width="160" height="144" alt="bgb00036" src="https://github.com/user-attachments/assets/ab7d3d81-0458-4649-a172-41c8c8045bfb" />
@@ -231,6 +298,23 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Restauration d'un échange coupé avant la sortie du jeu
 - Ajout d'un nom de PNJ d'échange (au lieu de "Dres.")
 - Les surnoms de Pokémon échangés sont en minuscule et un d'en eux à été renommé (la VF utilisait la version Japonaise)
+
+## Refonte des taux de capture
+Remplacement du système de capture par celui de 3ème génération (Crédit ZetaPhoenix, Vortiene)
+La formule est : 
+**[Taux de capture]** x **[% de PV retiré]** x **[Multi de Ball]** x **[Multi du Statut]**
+Les Balls ont comme multi : 
+- **Poké Ball** x1
+- **Super Ball** x1,5
+- **Safari Ball** x1,5
+- **Ultra Ball** x2
+
+Les statuts ont comme multi :
+- **Paralysie/Poison/Brûlure** x1,5 
+- **Sommeil/Gel** x2
+
+Il existe d'autres moyens d'augmenter le taux de capture, gardez l'oeil ouvert !
+
 ## Pokédex Version Améthyste
 Changement de type de certains Pokémon basé sur la réflexion du nouveau Pokédex Améthyste. Même si ces changements font parties, à la base, d'une réflexion plus globale, ils apportent un peu de variété sans dénaturer l'esprit original et vont sûrement donner plus d'intérêts à des Pokémons sous-utilisés. Ils apprennent des nouvelles attaques et CT/CS quand c’est cohérent.
 - **Roucool**, **Roucoups**, **Roucarnage**, **Piafabec** et **Rapasdepic** deviennent Vol
@@ -383,8 +467,7 @@ Le fait qu'il soit dans l'équipe de Peter semble le confirmer.
 <img width="160" height="144" alt="Capture d’écran 2025-08-09 232448" src="https://github.com/user-attachments/assets/049bd955-0946-4384-9990-8c9d0b6a880c" />
 
 ## Niveau maximum
-Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système optionnel bloquant le gain d'exp si vous n'avez pas le badges correspondant.
-Système lié au nombre de badge et pas à des badges spécifiques pour continuer à pouvoir les faire dans l'ordre choisi, voici les paliers :
+Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système bloquant le gain d'exp si vous n'avez pas le nombre badges correspondant :
 - **0 Badge** :  niveau 15 max
 - **1 Badge** :  niveau 20 max
 - **2 Badges** : niveau 25 max
@@ -396,8 +479,13 @@ Système lié au nombre de badge et pas à des badges spécifiques pour continue
 - **8 Badges** : niveau 65 max
 - **Ligue battue** : niveau 100 max
 
-Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur.
 Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+
+Précisions :
+- Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur
+- Capturer ou échanger un Pokémon ayant un niveau plus élevé que le palier actuel le rend désobéissant
+- Les maîtres d'arène vous préviendrons de votre palier actuel lorsqu'ils sont battus et en leur reparlant à n'importe quel moment
+- La maison des badges à Azuria permet de consulter tous les paliers et voir celui en cours
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
@@ -406,9 +494,8 @@ Ce système est conseillé mais peut être activé/désactivé à n'importe quel
 ## Mode difficile
 - S'active et se désactive à tout moment dans les options supplémentaires
 - Les dresseurs sont plus difficiles, surtout après la Ligue
-- Les IVs sont plus hauts
+- Les IVs des ennemis sont plus hauts
 - Les bonus des badges sont désactivés contre les dresseurs
-- La règle des coups critiques devient celle de Pokémon Stadium 
 - L'IA est un peu plus intelligente
 - Il est impossible d'utiliser rappel en combat
 - Les objets X sont 2 fois plus efficace
@@ -421,6 +508,7 @@ Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémenta
 - Vous ne pouvez capturer que le premier Pokémon sauvage que vous croisez dans chaque zone entière (le symbole **PK** apparaitra au dessus de ses PV)
 - Le mode ne commencera que lorsque vous aurez accès à vos premières Pokéballs
 - Il est obligatoire de renommer ses Pokémons afin de former des liens émotionnels plus forts avec eux
+- Les assistants ne demandent que 10 Pokémons à capturer
 ## Aléatoiriseurs
 - S'active et se désactive à tout moment dans les options supplémentaires (il est conseillé de s'y tenir cependant)
 - 3 modes aléatoires, permettent de rendre l'aventure complètement inédite
