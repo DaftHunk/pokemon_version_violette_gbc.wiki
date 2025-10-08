@@ -13,7 +13,7 @@ https://www.marcrobledo.com/RomPatcher.js/
 
 **Pokemon Blue (patched).gb** 
 en 
-**pokemon_version_violette.gbc**
+**Pokemon_Version_Violette.gbc**
 
 
 ## Version pré-patchée
