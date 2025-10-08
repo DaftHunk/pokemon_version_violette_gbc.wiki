@@ -72,7 +72,6 @@ Précisions :
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
 
 ## Mode difficile
-- S'active et se désactive à tout moment dans les options supplémentaires
 - Les dresseurs sont plus difficiles, surtout après la Ligue
 - Les IVs des ennemis sont plus hauts
 - Les bonus des badges sont désactivés contre les dresseurs
@@ -87,6 +86,7 @@ Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémenta
 - Vous ne pouvez capturer que le premier Pokémon sauvage que vous croisez dans chaque zone entière (le symbole **PK** apparaitra au dessus de ses PV)
 - Le mode ne commencera que lorsque vous aurez accès à vos premières Pokéballs
 - Il est obligatoire de renommer ses Pokémons afin de former des liens émotionnels plus forts avec eux
+- Les assistants ne demandent que 10 Pokémons à capturer
 ## Aléatoiriseurs
 - 3 modes aléatoires, permettent de rendre l'aventure complètement inédite
 - Chaque nouvelle partie à sa propre liste de Pokémon générés aléatoirement
