@@ -300,7 +300,7 @@ Pour plus d'info sur tout ces changements, consultez la [Documentation Google Sh
 - Les surnoms de Pokémon échangés sont en minuscule et un d'en eux à été renommé (la VF utilisait la version Japonaise)
 
 ## Refonte des taux de capture
-Remplacement du système de capture par celui de 3ème génération (Crédit ZetaPhoenix, Vortiene)
+Remplacement du système de capture par celui de 3ème génération.
 La formule est : 
 **[Taux de capture]** x **[% de PV retiré]** x **[Multi de Ball]** x **[Multi du Statut]**
 Les Balls ont comme multi : 
