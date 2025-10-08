@@ -489,16 +489,19 @@ Plus d'info : [Niveau maximum](https://github.com/DaftHunk/pokemon_version_viole
 ## Mode difficile
 Rend le jeu plus difficile via de nombreuses modifications.
 S'active et se désactive à tout moment dans les options supplémentaires. 
-Plus d'info : [Mode difficile](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#mode-difficile)
+
+Plus d'info : [Mode difficile](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#mode-difficile).
 
 ## Défi Nuzlocke
 Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémentaires au joueur.
 S'active et se désactive à tout moment dans les options supplémentaires.
-Plus d'info : [Nuzlocke](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#nuzlocke)
+
+Plus d'info : [Nuzlocke](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#nuzlocke).
 
 ## Aléatoiriseurs
 S'active et se désactive à tout moment dans les options supplémentaires (il est conseillé de s'y tenir cependant).
 3 modes aléatoires, permettent de rendre l'aventure complètement inédite.
-Plus d'info : [Aléatoiriseurs](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#al%C3%A9atoiriseurs)
+
+Plus d'info : [Aléatoiriseurs](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/3%5D-Configuration-en-jeu#al%C3%A9atoiriseurs).
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-30 123946" src="https://github.com/user-attachments/assets/5aed0c1f-8d34-4a8b-938b-8d06aea037b1" />
