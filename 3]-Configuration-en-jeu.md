@@ -50,8 +50,7 @@ Et non à ça :
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102018" src="https://github.com/user-attachments/assets/36122e8f-1f20-4fe2-aa3c-ef40af463ce8" />
 
 ## Niveau maximum
-Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système optionnel bloquant le gain d'exp si vous n'avez pas le badges correspondant.
-Système lié au nombre de badge et pas à des badges spécifiques pour continuer à pouvoir les faire dans l'ordre choisi, voici les paliers :
+Permet de rendre le jeu beaucoup plus intéressant que la désobéissance du jeu de base, avec un système bloquant le gain d'exp si vous n'avez pas le nombre badges correspondant :
 - **0 Badge** :  niveau 15 max
 - **1 Badge** :  niveau 20 max
 - **2 Badges** : niveau 25 max
@@ -63,8 +62,11 @@ Système lié au nombre de badge et pas à des badges spécifiques pour continue
 - **8 Badges** : niveau 65 max
 - **Ligue battue** : niveau 100 max
 
-Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur.
-Ce système est conseillé mais peut être activé/désactivé à n'importe quel moment dans les Options Supplémentaires.
+Précisions :
+- Le message de gain d'exp est remplacé quand le maximum est atteint pour prévenir le joueur
+- Capturer ou échanger un Pokémon ayant un niveau plus élevé que le palier actuel le rend désobéissant
+- Les maîtres d'arène vous préviendrons de votre palier actuel lorsqu'ils sont battus et en leur reparlant à n'importe quel moment
+- La maison des badges à Azuria permet de consulter tous les paliers et voir celui en cours
 
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102155" src="https://github.com/user-attachments/assets/471146e3-0104-4838-966a-6d9df68dc2d5" />
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
