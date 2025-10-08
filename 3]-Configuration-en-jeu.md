@@ -72,10 +72,10 @@ Précisions :
 <img width="160" height="144" alt="Capture d’écran 2025-08-28 102111" src="https://github.com/user-attachments/assets/45f55699-cdf7-4982-a3f8-500d74a8248d" />
 
 ## Mode difficile
+- S'active et se désactive à tout moment dans les options supplémentaires
 - Les dresseurs sont plus difficiles, surtout après la Ligue
-- Les IVs sont plus hauts
+- Les IVs des ennemis sont plus hauts
 - Les bonus des badges sont désactivés contre les dresseurs
-- La règle des coups critiques devient celle de Pokémon Stadium 
 - L'IA est un peu plus intelligente
 - Il est impossible d'utiliser rappel en combat
 - Les objets X sont 2 fois plus efficace
