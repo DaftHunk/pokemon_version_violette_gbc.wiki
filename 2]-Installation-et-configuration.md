@@ -1,4 +1,14 @@
 # Installation
+3 choix s'offrent à vous pour télécharger la rom.
+## Romstation
+Vous pouvez la télécharger directement sur Romstation
+https://www.romstation.fr/games/gbc/pokemon-version-violette-r91199
+
+## Version pré-patchée
+- Vous pouvez télécharger directement la rom pré-patchée sur mon [Discord](https://discord.gg/ZatqJRXzCm)
+- Dans **#infos-générales**, réagissez avec le badge <img width="20" height="20" alt="321f53d23aaed0465f1288b5b3deeeeb" src="https://github.com/user-attachments/assets/69bceea8-28ae-4c40-bec0-66a5e046a181" /> pour voir tout ce qui concerne **Pokémon Version Violette**
+- La dernière version sera toujours dispo dans **#mises-à-jour**
+
 ## Patcher soi-même
 - Vous avez besoin d'une rom de **Pokemon Blue US**
 
@@ -14,12 +24,6 @@ https://www.marcrobledo.com/RomPatcher.js/
 **Pokemon Blue (patched).gb** 
 en 
 **Pokemon_Version_Violette.gbc**
-
-
-## Version pré-patchée
-- Vous pouvez télécharger directement la rom pré-patchée sur mon [Discord](https://discord.gg/ZatqJRXzCm)
-- Dans **#infos-générales**, réagissez avec le badge <img width="20" height="20" alt="321f53d23aaed0465f1288b5b3deeeeb" src="https://github.com/user-attachments/assets/69bceea8-28ae-4c40-bec0-66a5e046a181" /> pour voir tout ce qui concerne **Pokémon Version Violette**
-- La dernière version sera toujours dispo dans **#mises-à-jour**
 
 # Emulation
 ## Emulateurs conseillés
