@@ -9,7 +9,7 @@
 N'utilisez **JAMAIS** d'autres codes que ceux-ci, la mémoire n'est pas la même que dans le jeu de base donc **les codes du jeu original vont casser votre jeu**, même si ce n'est pas visible de suite !
 - **01033CD1** : Désactiver les rencontres
 - **010138CD** : Traverser les murs
-- **00995FD3** : Argent infini
+- **01995FD3** : Argent infini
 - **01FF16D0** : PV infini
 - **01xxD8CF** : Remplacer les Pokémons sauvages (Remplacer xx pour l'[id $xx du Pokémon](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/pokemon_constants.asm))
 - **01xx7DCF** : Remplacer le premier objet du magasin (Remplacer xx pour l'[id $xx de l'objet](https://github.com/DaftHunk/pokemon_version_violette/blob/master/constants/item_constants.asm))
