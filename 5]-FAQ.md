@@ -6,18 +6,16 @@ Non, tous les Pokémons sont accessibles en jeu sans triche et sans échange (Me
 Des pnjs vous donneront des indices en jeu (la méthode originale fonctionne aussi)
 
 ## Où se trouve les pnjs ? 
-***
-
-- Gravalanch : ||Cramois'Ile||
-- Kadabra : ||Argenta||
-- Machopeur : ||Océane||
-- Spectrum : ||Lavanville ||
+- Gravalanch : Cramois'Ile
+- Kadabra : Argenta
+- Machopeur : Océane
+- Spectrum : Lavanville
 
 ## Dois-je faire le glitch pour empêcher l'Océane de partir ?
 Non, l'Océane reviendra après la Ligue
 
 ## Où se trouve le premier des 4 dresseurs ? 
-||Il faut dire non au Professeur Chen quand il demande si on veut faire vérifier son Pokédex||
+Il faut dire non au Professeur Chen quand il demande si on veut faire vérifier son Pokédex
 
 ## Peut-on acheter les Pierres Lune, Peau Métal et Super Bonbon ? 
 Oui, ils seront tous disponibles au nouveau marchand de Céladopole après la Ligue
@@ -33,5 +31,3 @@ Elle commence dans le Zoo de Parmanie
 
 ## Y a-t-il un contenu post-Ligue ?
 Oui, il y a beaucoup de choses à faire après la Ligue, un bon point de départ est d'aller chercher son certificat au Manoir de Céladopole
-***
-
