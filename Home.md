@@ -30,6 +30,9 @@ Cette version restaure de nombreux contenus qui n'ont jamais atteint le public o
 ## Pour plus d'infos ou en cas de support
 [Discord Chez Daft Hunk](https://discord.gg/ZatqJRXzCm)
 
+## FAQ
+[FAQ](https://github.com/DaftHunk/pokemon_version_violette_gbc/wiki/5%5D-FAQ)
+
 ## Bloqué ou besoin d'infos précises ? 
 Consultez la documentation complète (Attention aux divulgâchage!) :
 
