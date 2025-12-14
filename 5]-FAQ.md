@@ -6,6 +6,8 @@ Non, tous les Pokémons sont accessibles en jeu sans triche et sans échange (Me
 Des pnjs vous donneront des indices en jeu (la méthode originale fonctionne aussi)
 
 ## Où se trouve les pnjs ? 
+***
+
 - Gravalanch : ||Cramois'Ile||
 - Kadabra : ||Argenta||
 - Machopeur : ||Océane||
@@ -31,3 +33,5 @@ Elle commence dans le Zoo de Parmanie
 
 ## Y a-t-il un contenu post-Ligue ?
 Oui, il y a beaucoup de choses à faire après la Ligue, un bon point de départ est d'aller chercher son certificat au Manoir de Céladopole
+***
+
