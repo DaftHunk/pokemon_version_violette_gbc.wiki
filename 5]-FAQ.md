@@ -11,6 +11,9 @@ Des pnjs vous donneront des indices en jeu (la méthode originale fonctionne aus
 - Machopeur : Océane
 - Spectrum : Lavanville
 
+## Magicarpe est arrivé niveau 20 et n'a pas évolué, est-ce normal ?
+Oui pour équilibrer l'amélioration que Léviathor a reçu
+
 ## Dois-je faire le glitch pour empêcher l'Océane de partir ?
 Non, l'Océane reviendra après la Ligue
 
