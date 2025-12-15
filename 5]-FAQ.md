@@ -14,6 +14,10 @@ Des pnjs vous donneront des indices en jeu (la méthode originale fonctionne aus
 ## Magicarpe est arrivé niveau 20 et n'a pas évolué, est-ce normal ?
 Oui pour équilibrer l'amélioration que Léviathor a reçu
 
+## Que veut dire : "Le Pokémon a esquivé la Ball!"
+En génération 1, cela veut dire que le taux de capture est très faible mais pas impossible.
+Essayez avec de meilleurs Balls, changements de statuts et en affaiblissant le Pokémon (il existe encore d'autres méthodes à découvrir en jeu)
+
 ## Dois-je faire le glitch pour empêcher l'Océane de partir ?
 Non, l'Océane reviendra après la Ligue
 
