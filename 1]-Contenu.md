@@ -141,7 +141,7 @@ Elles ont été intégrées en jeu et dans le Baladeur.
 - Ajouts et modification des dresseurs présents pour qu'ils représentent chacun le meilleur de leur catégorie
 - Changement de leur placement pour qu'ils ne soient plus esquivables
 - Quand vous sortez de la grotte (KO, tp ou autre), ils sont de nouveau activés, vous devez donc passer la zone d'une traite !
-- J'ai désactivé la remise à zéro des puzzles en contrepartie pour ne pas avoir à les refaire
+- Les puzzles ne sont plus remis à zéro en contrepartie pour ne pas avoir à les refaire
 - Refonte des Routes 22 et 23 pour les rendre plus intéressants et cohérents visuellement
 - Quelques changements de la position des objets cachés pour les rendre un peu plus évidents 
 
