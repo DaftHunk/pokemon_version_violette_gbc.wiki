@@ -38,3 +38,19 @@ Elle commence dans le Zoo de Parmanie
 
 ## Y a-t-il un contenu post-Ligue ?
 Oui, il y a beaucoup de choses à faire après la Ligue, un bon point de départ est d'aller chercher son certificat au Manoir de Céladopole
+
+## Comment fonctionnent la Pierres Brume et le Modif.Gène ?
+**Modif.Gène** :
+- Relance le jet d'IV avec un minimum à 8 dans chaque
+- Si les EVs sont déjà au max, mets les IVs au max
+**Pierre Brume** :
+- Niveau 30 mini
+- Maximise les EVs
+- Si les EVs sont déjà au max, mets les IVs au max
+
+## Comment améliorer les chances de capture 
+- PV au minimum (croc de mort laisse à 1pv)
+- Gel est plus efficace
+- Bas + B maintenue 
+- Le Capadex contient des astuces de capture cachés
+- Hyper Ball (elles sont corrigées dans Violette)
