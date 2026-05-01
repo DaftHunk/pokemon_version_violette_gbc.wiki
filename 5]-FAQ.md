@@ -43,6 +43,7 @@ Oui, il y a beaucoup de choses à faire après la Ligue, un bon point de départ
 **Modif.Gène** :
 - Relance le jet d'IV avec un minimum à 8 dans chaque
 - Si les EVs sont déjà au max, mets les IVs au max
+
 **Pierre Brume** :
 - Niveau 30 mini
 - Maximise les EVs
