@@ -50,7 +50,7 @@ Oui, il y a beaucoup de choses à faire après la Ligue, un bon point de départ
 - Si les EVs sont déjà au max, mets les IVs au max
 
 ## Comment améliorer les chances de capture 
-- PV au minimum (croc de mort laisse à 1pv)
+- PV au minimum (Croc Fatal laisse à 1pv)
 - Gel est plus efficace
 - Bas + B maintenue 
 - Le Capadex contient des astuces de capture cachés
