@@ -74,12 +74,13 @@ Précisions :
 ## Mode difficile
 - Les dresseurs sont plus difficiles, surtout après la Ligue
 - Les IVs des ennemis sont plus hauts
+- Les EVs des ennemis sont toujours au maximum de leur niveau
 - Les bonus des badges sont désactivés contre les dresseurs
 - L'IA est un peu plus intelligente
 - Il est impossible d'utiliser rappel en combat
 - Les objets X sont 2 fois plus efficace
-- Les Stats Exp des ennemis sont toujours au maximum de leur niveau en mode difficile
-- Vous ne pouvez plus changer de Pokémon quand votre adversaire remplace son Pokémon KO en mode difficile
+- Vous ne pouvez plus changer de Pokémon quand votre adversaire remplace son Pokémon KO
+
 ## Nuzlocke
 Le défi Nuzlocke est un mode de jeu difficile imposant des règles supplémentaires au joueur.
 - Un Pokémon qui se retrouve K.O. est considéré comme mort, et ne peut plus être utilisé (il sera Gelé et bloqué à 1pv pour toujours)
