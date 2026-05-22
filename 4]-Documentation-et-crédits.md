@@ -1,7 +1,7 @@
 # Documentation
 - [Documentation complète](https://docs.google.com/spreadsheets/d/1nh3vi-TdhZu3ZT1ZbH4gDMEPXbZw5eX-k1_drcTCmc4/edit?usp=sharing) (Attention aux spoils !)
-- [Carte complète](https://github.com/DaftHunk/pokemon_version_violette_gbc/blob/master/docs/Maps/Carte%20Version%20Violette.png)
-- [Carte non-divulgâcheuse](https://github.com/DaftHunk/pokemon_version_violette_gbc/blob/master/docs/Maps/Carte%20Version%20Violette%20-%20non%20divulg%C3%A2cheuse.png)
+- [Carte complète](https://github.com/DaftHunk/pokemon_version_violette_gbc/tree/master/boxart/Carte%20Version%20Violette.png)
+- [Carte non-divulgâcheuse](https://github.com/DaftHunk/pokemon_version_violette_gbc/tree/master/boxart/Carte%20Version%20Violette%20-%20non%20divulg%C3%A2cheuse.png)
 - [Les sources](https://github.com/DaftHunk/pokemon_version_violette)
 
 # Triches
